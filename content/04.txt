@@ -162,16 +162,24 @@ UK primary care guidance, including NICE CKS, classifies serum sodium as mild (1
 **Medicines.** The commonest culprits are thiazide and thiazide-like diuretics, SSRIs, antipsychotics, trimethoprim and carbamazepine. Loop diuretics, ACE inhibitors, proton pump inhibitors, opioids and other anticonvulsants are less common causes. Stop the likely medicine where it is safe to do so and repeat sodium in 2 weeks, or sooner if concerned. SIADH without an explanation should prompt a search for malignancy.
 
 ## Myelodysplasia
-Myelodysplastic syndromes, now also called myelodysplastic neoplasms, are clonal bone marrow disorders that produce abnormal blood cells. They occur mainly in older people. The result is anaemia, infection or bleeding, and some people progress to acute myeloid leukaemia.
+The myelodysplastic syndromes, now also called myelodysplastic neoplasms, are clonal bone marrow neoplasms with ineffective blood cell production, abnormal-looking cells and low counts, and a variable tendency to progress to acute myeloid leukaemia. UK incidence is about 3.7 per 100,000 a year, the median age at diagnosis is 75.7 years, and men are affected about twice as often as women ([Killick 2021](https://doi.org/10.1111/bjh.17612)).
 
-In general practice the clue is an unexplained macrocytic anaemia, or more than one low cell line. Before referral:
+In general practice the clue is an unexplained macrocytic anaemia, or more than one low cell line. Standard practice before referral is to:
 - check vitamin B12, folate, reticulocytes, a blood film, liver and thyroid function
 - ask about alcohol
 - review medicines such as methotrexate, azathioprine and hydroxycarbamide
 
-A persistent unexplained cytopenia needs haematology advice. Diagnosis rests on bone marrow examination and genetic tests, and a risk score guides treatment. For people living with frailty, haematologists may defer a marrow examination where the result would not change management; advice is still useful.
+A persistent unexplained cytopenia needs haematology advice. The British Society for Haematology guideline says people with suspected myelodysplasia should be assessed by a haematologist with a specialist interest, and that every diagnosed patient should be discussed at a multidisciplinary meeting. Diagnosis rests on bone marrow examination and genetic tests. The revised International Prognostic Scoring System is used for all patients; it separates lower-risk from higher-risk disease, which are managed differently.
 
-Treatment ranges from monitoring and transfusion to erythropoiesis-stimulating agents, lenalidomide for disease with a 5q deletion ([NICE TA322](https://www.nice.org.uk/guidance/ta322)), azacitidine for higher-risk disease ([NICE TA218](https://www.nice.org.uk/guidance/ta218)) and, for a few, stem cell transplantation.
+**Supportive care** is central at every stage, and much of it reaches general practice.
+
+|Problem|British Society for Haematology guidance
+|Anaemia|Transfuse to relieve symptoms. Thresholds are individualised; a UK audit found about 80 g/L in common use, and in an exploratory analysis of the one randomised trial quality of life was better with a higher threshold. Dependence on transfusion is linked to shorter survival and poorer quality of life
+|Neutropenia and infection|Follow the local policy for neutropenic sepsis
+|Low platelets|No prophylactic platelet transfusion for stable patients who are not bleeding and not having intensive chemotherapy. Platelets are given for clinically significant bleeding (WHO grade 2 or above); tranexamic acid can be considered for bleeding from mucous membranes
+|Information and support|A clinical nurse specialist for every patient, information revisited at least once a year, and patient groups such as MDS UK
+
+**Disease-directed treatment.** For lower-risk disease with symptomatic anaemia and haemoglobin below 100 g/L, an erythropoiesis-stimulating agent is first-line treatment in people likely to respond; epoetin alfa is licensed where the serum erythropoietin level is below 200 IU/L. Other options include lenalidomide for disease with a 5q deletion ([NICE TA322](https://www.nice.org.uk/guidance/ta322)), azacitidine for higher-risk disease ([NICE TA218](https://www.nice.org.uk/guidance/ta218)) and, for a few, stem cell transplantation.
 
 !pp For a patient with known myelodysplasia: fever with a low neutrophil count is an emergency; review antiplatelets and anticoagulants with haematology when platelets are low; regular transfusion leads to iron overload; and the course of the disease makes advance care planning relevant.
 
@@ -228,7 +236,7 @@ Q A man of 79 has haemoglobin 98 g/L, mean cell volume 108 fL, neutrophils 1.1 a
 - [NICE NG203: chronic kidney disease](https://www.nice.org.uk/guidance/ng203)
 - [NHS Lothian RefHelp: hyponatraemia](https://apps.nhslothian.scot/refhelp/?p=25616)
 - [NICE CKS: hyponatraemia](https://cks.nice.org.uk/topics/hyponatraemia/) | Companion reading
-- [British Society for Haematology guidelines](https://b-s-h.org.uk/guidelines) | Diagnosis and management of myelodysplastic syndromes, 2021
+- [Killick 2021: British Society for Haematology guidelines for the management of adult myelodysplastic syndromes](https://doi.org/10.1111/bjh.17612) | Pages 267 to 269 were read; the remaining pages and the companion guideline on diagnosis were not available
 @reflect What happens in your practice when an acute kidney injury warning arrives after 5 pm on a Friday?
 
 @module capacity | Law and protection | Capacity, consent and decision-making | 25
