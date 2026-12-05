@@ -169,19 +169,28 @@ In general practice the clue is an unexplained macrocytic anaemia, or more than 
 - ask about alcohol
 - review medicines such as methotrexate, azathioprine and hydroxycarbamide
 
-A persistent unexplained cytopenia needs haematology advice. The British Society for Haematology guideline says people with suspected myelodysplasia should be assessed by a haematologist with a specialist interest, and that every diagnosed patient should be discussed at a multidisciplinary meeting. Diagnosis rests on bone marrow examination and genetic tests. The revised International Prognostic Scoring System is used for all patients; it separates lower-risk from higher-risk disease, which are managed differently.
+A persistent unexplained cytopenia needs haematology advice. The British Society for Haematology guideline says people with suspected myelodysplasia should be assessed by a haematologist with a specialist interest, and that every diagnosed patient should be discussed at a multidisciplinary meeting. Diagnosis rests on bone marrow examination and genetic tests. The revised International Prognostic Scoring System is used for all patients and separates lower-risk from higher-risk disease. Median survival in higher-risk disease is 0.8 to 1.6 years.
 
 **Supportive care** is central at every stage, and much of it reaches general practice.
 
 |Problem|British Society for Haematology guidance
 |Anaemia|Transfuse to relieve symptoms. Thresholds are individualised; a UK audit found about 80 g/L in common use, and in an exploratory analysis of the one randomised trial quality of life was better with a higher threshold. Dependence on transfusion is linked to shorter survival and poorer quality of life
+|Iron overload|Each unit of red cells delivers 200 to 250 mg of iron, and heart disease is the main cause of death other than leukaemia. Consider chelation in suitable lower-risk patients at about 20 units transfused or a ferritin above 1,000 micrograms/L. Ferritin is checked every 12 weeks. Deferasirox is the preferred chelator, with eye and hearing checks before treatment and yearly
 |Neutropenia and infection|Follow the local policy for neutropenic sepsis
 |Low platelets|No prophylactic platelet transfusion for stable patients who are not bleeding and not having intensive chemotherapy. Platelets are given for clinically significant bleeding (WHO grade 2 or above); tranexamic acid can be considered for bleeding from mucous membranes
 |Information and support|A clinical nurse specialist for every patient, information revisited at least once a year, and patient groups such as MDS UK
 
-**Disease-directed treatment.** For lower-risk disease with symptomatic anaemia and haemoglobin below 100 g/L, an erythropoiesis-stimulating agent is first-line treatment in people likely to respond; epoetin alfa is licensed where the serum erythropoietin level is below 200 IU/L. Other options include lenalidomide for disease with a 5q deletion ([NICE TA322](https://www.nice.org.uk/guidance/ta322)), azacitidine for higher-risk disease ([NICE TA218](https://www.nice.org.uk/guidance/ta218)) and, for a few, stem cell transplantation.
+**Disease-directed treatment** depends on the risk group.
 
-!pp For a patient with known myelodysplasia: fever with a low neutrophil count is an emergency; review antiplatelets and anticoagulants with haematology when platelets are low; regular transfusion leads to iron overload; and the course of the disease makes advance care planning relevant.
+|Group|Treatment|What the guideline says
+|Lower risk|Erythropoiesis-stimulating agent|First line for symptomatic anaemia, or haemoglobin below 100 g/L, where a response is likely. Response is predicted by transfusion need and serum erythropoietin: 74% when both are low, 23% when one is high, 7% when both are high. Start soon after diagnosis, before transfusion dependence; try for up to 24 weeks; keep haemoglobin at or below 120 g/L
+|Lower risk with a 5q deletion|Lenalidomide|For transfusion-dependent disease when an erythropoiesis-stimulating agent has failed or is unsuitable ([NICE TA322](https://www.nice.org.uk/guidance/ta322)). Taken for 21 days of each 28-day cycle
+|Higher risk, fit for transplant|Allogeneic stem cell transplant|The only treatment with curative potential. Age alone does not rule it out; fitness and other conditions decide
+|Higher risk, not for transplant|Azacitidine|First line ([NICE TA218](https://www.nice.org.uk/guidance/ta218)). Given for 7 days every 28 days, with at least 6 cycles before response is judged. Median survival in the trial was 24.5 months against 15.0 with conventional care; in routine practice it has been 12.4 to 18.9 months, and the guideline asks that patients are told this
+
+Luspatercept reduced transfusion need in a trial in lower-risk disease with ring sideroblasts. The 2021 guideline could not recommend it because it had no UK licence then. NICE has made no recommendation: its appraisal ended when the company made no submission ([NICE TA844](https://www.nice.org.uk/guidance/ta844)), and a new appraisal is awaiting development.
+
+!pp For a patient with known myelodysplasia: fever with a low neutrophil count is an emergency; review antiplatelets and anticoagulants with haematology when platelets are low; regular transfusion leads to iron overload, which is followed with ferritin; and the outlook, particularly in higher-risk disease, makes advance care planning relevant.
 
 [NICE NG12](https://www.nice.org.uk/guidance/ng12) advises a full blood count within 48 hours for adults with features of leukaemia such as pallor, persistent fatigue, unexplained fever, unexplained infection, bruising, bleeding, petechiae, generalised lymphadenopathy or hepatosplenomegaly.
 
@@ -236,7 +245,8 @@ Q A man of 79 has haemoglobin 98 g/L, mean cell volume 108 fL, neutrophils 1.1 a
 - [NICE NG203: chronic kidney disease](https://www.nice.org.uk/guidance/ng203)
 - [NHS Lothian RefHelp: hyponatraemia](https://apps.nhslothian.scot/refhelp/?p=25616)
 - [NICE CKS: hyponatraemia](https://cks.nice.org.uk/topics/hyponatraemia/) | Companion reading
-- [Killick 2021: British Society for Haematology guidelines for the management of adult myelodysplastic syndromes](https://doi.org/10.1111/bjh.17612) | Pages 267 to 269 were read; the remaining pages and the companion guideline on diagnosis were not available
+- [Killick 2021: British Society for Haematology guidelines for the management of adult myelodysplastic syndromes](https://doi.org/10.1111/bjh.17612)
+- [NICE TA844: luspatercept for anaemia caused by myelodysplastic syndromes](https://www.nice.org.uk/guidance/ta844) | Terminated appraisal
 @reflect What happens in your practice when an acute kidney injury warning arrives after 5 pm on a Friday?
 
 @module capacity | Law and protection | Capacity, consent and decision-making | 25

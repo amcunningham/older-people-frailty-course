@@ -35,7 +35,7 @@ Law and guidance differ between the four UK nations in places. Where they do, th
 ## Known limits
 
 - NICE CKS pages could not be opened when the course was written. They are listed as companion reading, and the content rests on the NICE guidelines themselves.
-- The myelodysplasia section (module 11) draws on the first three pages of the British Society for Haematology management guideline: epidemiology, risk groups, supportive care and the indication for erythropoiesis-stimulating agents. The rest of that guideline and its companion on diagnosis were not available, so the advice on tests before referral and the outline of other treatments rest on standard practice and NICE technology appraisals.
+- In the myelodysplasia section (module 11), management follows the British Society for Haematology guideline (Killick 2021). The advice on tests before referral rests on standard practice, because the companion guideline on diagnosis was not available.
 - The osteoporosis module uses NICE's published extracts of NG259 and the Royal Osteoporosis Society summary. It omits the full wording on who to assess and the treatment criteria.
 - A few items were written from memory because the source page was blocked: 4AT scoring, the Clinical Frailty Scale descriptions, the 2024 Lancet Commission figures, the antihypertensive withdrawal trial and the capacity case law.
 - Whether the Liberty Protection Safeguards consultation has opened since the June 2026 Supreme Court judgment was not confirmed.
