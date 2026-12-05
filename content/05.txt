@@ -1,0 +1,327 @@
+@module safeguarding | Law and protection | Safeguarding adults in care homes | 20
+@lead The legal framework in each nation, the indicators NICE lists, and what a visiting clinician should do.
+@obj
+- State when the statutory safeguarding duty applies
+- Distinguish indicators that should make you consider abuse or neglect from those that should make you suspect it
+- Take the right immediate actions, including when managers are implicated
+- Recognise organisational abuse and neglect
+
+## The framework
+In England the [Care Act 2014](https://www.gov.uk/government/publications/care-act-statutory-guidance/care-and-support-statutory-guidance) places a duty on the local authority to make enquiries (a section 42 enquiry) when an adult:
+- has needs for care and support,
+- is experiencing, or is at risk of, abuse or neglect, and
+- because of those needs cannot protect themselves.
+
+The statutory guidance sets six principles: empowerment, prevention, proportionality, protection, partnership and accountability. It lists ten types of abuse: physical, domestic, sexual, psychological, financial or material, modern slavery, discriminatory, organisational, neglect and acts of omission, and self-neglect.
+
+|Nation|Framework
+|England|Care Act 2014
+|Wales|Social Services and Well-being (Wales) Act 2014, with a duty on partner agencies to report an adult at risk
+|Scotland|Adult Support and Protection (Scotland) Act 2007
+|Northern Ireland|Policy-based: Adult Safeguarding, Prevention and Protection in Partnership (2015). An [Adult Protection Bill](https://www.niassembly.gov.uk/assembly-business/legislation/2022-2027-mandate/primary-legislation-bills-22-27-mandate/adult-protection-bill) was introduced in June 2025 and the Health Committee reported on it in March 2026
+
+## Consider or suspect
+[NICE NG189](https://www.nice.org.uk/guidance/ng189) sorts indicators into two levels. To **consider** abuse or neglect means it is one possible explanation. To **suspect** it means a serious level of concern. No single indicator is proof. Several indicators together, of which at least one is at the "suspect" level, should be treated as suspected abuse or neglect.
+
+|Type|Consider|Suspect
+|Neglect|Unsuitable clothing; unintentional weight change; no access to outdoor space|No agreed care plan; deteriorating health with no response from staff; malnourishment; dirty surroundings
+|Physical|Unexplained minor bruising, cuts or pain|Repeated injuries; grip marks or burns; unexplained fractures; unauthorised restraint
+|Psychological|Spoken to rudely; sudden withdrawal|Shouted at or threatened; repeated humiliation; denied advocacy
+|Financial|Money or possessions poorly recorded or lost|Allowance spent on gifts for staff; a will changed under duress; a power of attorney signed without capacity
+|Sexual|Sexualised language; resisting touch; avoiding certain people|A relationship with a staff member; unexplained genital injury or infection in a person who lacks capacity to consent
+
+Where an indicator may reflect self-neglect, NICE asks you to find out why the person is refusing support, whether they have capacity, and what support they would accept.
+
+## What to do
+**If you consider abuse or neglect:** get medical attention for the resident if needed, record what you found, seek advice from the safeguarding lead, check whether other indicators have been recorded before, raise the concern with the manager, and watch for recurrence.
+
+**If you suspect it:**
+- act, and do not assume someone else will
+- if anyone is in immediate danger, call 999 and stay with the resident
+- record what happened, when, where and who was involved, in the person's own words; ask open questions that do not lead
+- do not investigate or confront the person alleged to be responsible, and preserve evidence
+- tell the resident you have to report it, to whom and why; do not promise confidentiality
+- report to the safeguarding lead or a senior member of staff as soon as practical
+- if they are implicated, or you lack confidence in an internal report, go to the local authority
+- report a suspected crime to the police if the resident cannot or will not
+
+NICE states that when abuse or neglect is suspected a referral is still made if the resident does not want action taken. The resident's wishes guide what follows, in line with Making Safeguarding Personal.
+
+## Organisational abuse and neglect
+|Consider|Suspect
+|No clear safeguarding lead; managers rarely seen on the floor|Incidents deliberately not reported
+|Few staff on each shift; high turnover and absence|Records falsified or missing
+|Rigid routines and restrictive practice|Repeated hospital admissions that lead to enquiries
+|Residents not referred to GPs or dentists|Residents' money misused
+|Call bells removed; visitors discouraged|Residents moved out after a complaint
+
+A GP who visits weekly sees patterns across residents that a single contact cannot show: unexplained bruising, weight loss, dehydration, late calls for help, medication errors and repeated requests for sedation. Record them in a way that lets a pattern be seen. Requests for sedating medicines now also bear on whether a resident is deprived of their liberty (module 12).
+
+@case Bruises on the round
+During your weekly round you examine Mr E, 85, who has advanced dementia. He has bruises on both upper arms in the pattern of fingers, and he flinches when one carer approaches. A senior carer says he bruises easily on aspirin.
+? What do you do?
+> Bruising in a grip pattern is an indicator at the "suspect" level, and his reaction to one carer adds to it. Make sure he is safe now, examine him fully and record the findings with a body map, in factual terms.
+> Do not question the carer or investigate. Tell the manager and the safeguarding lead that you are making a safeguarding referral, unless they are implicated, in which case go directly to the local authority. Consider whether a crime may have been committed.
+> He probably lacks capacity to decide about a referral; involve his family or attorney. Ask yourself whether other residents are at risk and whether you have seen other indicators in this home.
+
+@quiz
+Q Which of these is one of the three conditions for a section 42 enquiry under the Care Act 2014?
+- The adult must be over 65
+- The adult must lack mental capacity
++ The adult has care and support needs and, because of them, cannot protect themselves
+- The alleged abuser must be a paid carer
+= The duty applies to an adult with care and support needs who is experiencing or at risk of abuse or neglect and cannot protect themselves because of those needs. Age and capacity are not conditions.
+
+Q In NICE NG189, how are bruises in a grip pattern classed?
+- An indicator to consider physical abuse
++ An indicator to suspect physical abuse
+- A normal finding in people taking aspirin
+- An indicator of self-neglect
+= Injuries unlikely to be accidental, such as grip marks, are at the "suspect" level. Unexplained minor bruising is at the "consider" level.
+
+Q A resident tells you a carer has hit her and asks you to keep it secret. What should you do?
+- Agree, to keep her trust
+- Speak to the carer first to hear their account
++ Explain that you have to report it, to whom and why
+- Wait to see whether it happens again
+= NICE advises telling the person that the concern must be reported and not promising confidentiality. Confronting the alleged abuser is not your role.
+
+Q You suspect neglect in a home where the manager is also the safeguarding lead and appears to be part of the problem. Where do you report?
+- To the manager, as policy requires
+- To the resident's family only
++ To the local authority
+- Nowhere until you have proof
+= Where the safeguarding lead or manager is implicated, or you lack confidence in internal reporting, NICE directs you to the local authority.
+
+@src
+- [NICE NG189: safeguarding adults in care homes](https://www.nice.org.uk/guidance/ng189)
+- [Care and support statutory guidance](https://www.gov.uk/government/publications/care-act-statutory-guidance/care-and-support-statutory-guidance) | Chapter 14, safeguarding
+- [Northern Ireland Assembly: Adult Protection Bill](https://www.niassembly.gov.uk/assembly-business/legislation/2022-2027-mandate/primary-legislation-bills-22-27-mandate/adult-protection-bill)
+@reflect Do you know who the safeguarding lead is in each home you visit, and the local authority number to call?
+
+@module falls | Falls and end of life | Falls | 20
+@lead The 2025 NICE guideline: who needs a comprehensive assessment, what it contains, and which interventions are recommended.
+@obj
+- Ask about falls as NICE recommends
+- Decide who needs a comprehensive falls assessment
+- List the components of that assessment
+- Match interventions to NICE's recommendations in the community and in care homes
+
+## Scale
+About a third of people aged 65 and over, and about half of those aged 80 and over, fall at least once a year. In 2022/23 there were about 210,000 emergency admissions for falls in people aged 65 and over in England. Between 18% and 33% of people die within a year of a hip fracture ([NICE, 2025](https://www.nice.org.uk/news/articles/new-guideline-will-help-cut-falls-and-related-hospital-admissions-for-older-and-at-risk-people)).
+
+## Who the guideline covers
+!new [NICE NG249](https://www.nice.org.uk/guidance/ng249) replaced CG161 in April 2025. It covers people aged 65 and over, and people aged 50 to 64 with a factor that raises their risk, such as arthritis, dementia, diabetes, Parkinson's disease, a previous stroke or a learning disability. It applies in the community, in care homes and on hospital wards.
+
+NICE says falls risk prediction tools should not be used to predict a person's risk of falling.
+
+## Asking and sorting
+Ask about falls when a person presents after one, and opportunistically at routine appointments and annual health checks: have they fallen in the last year, and what happened?
+
+|Finding|Action
+|A fall in the last year and any of: living with frailty; an injury that needed medical or surgical treatment; loss of consciousness; unable to get up unaided; two or more falls|Offer a comprehensive falls assessment and management
+|A fall in the last year, none of the above|Assess gait and balance. If impaired, offer a falls prevention exercise programme and consider a home hazard assessment
+|No fall, or one fall with normal gait and balance|Information and advice on physical activity
+|Any care home resident or hospital inpatient|Offer a comprehensive falls assessment
+
+## The comprehensive assessment
+NICE lists what to include where appropriate:
+- alcohol misuse
+- cardiovascular examination, including lying and standing blood pressure
+- cognition and mood
+- delirium, in hospital and care homes
+- diet, fluid intake and weight loss
+- dizziness; with rotational vertigo, consider a Dix-Hallpike manoeuvre
+- footwear and foot condition
+- functional ability, including fear of falling
+- gait, balance, mobility and muscle strength
+- hearing and vision
+- long-term conditions that affect daily life
+- medication review
+- neurological examination
+- osteoporosis risk
+- urinary continence
+
+Each risk found should be addressed promptly, in the same service or by referral.
+
+## Interventions
+|Intervention|NICE recommendation in the community
+|Falls prevention exercise programme|Progressive, tailored, focused on balance, coordination, strength and power, and delivered by trained professionals
+|Home hazard assessment and intervention|Offer after a comprehensive assessment, using a validated tool; an occupational therapist is preferred
+|Medicines|Consider a structured medication review. Review psychotropic medicines, discuss their falls risk and plan withdrawal where appropriate
+|Vitamin D|Encourage NHS advice for bone and muscle health; evidence that it reduces falls is insufficient
+|Vision|Refer for cataract surgery where cataract impairs vision
+|Unexplained falls|Investigate for cardioinhibitory carotid sinus hypersensitivity and consider pacing
+|Fear of falling|Consider a cognitive behavioural intervention where exercise has not helped
+
+In care homes, NICE advises a daily routine that includes regular standing and walking, an exercise programme for residents able to take part, review of psychotropic medicines, and reassurance that moving about is to be encouraged.
+
+## After a fall
+- Look for injury and for the consequences of a long lie
+- Look for a cause: syncope, acute illness, a new medicine, postural hypotension
+- Assess fracture risk (module 9)
+- Teach how to get up and how to call for help
+
+@case A trip on the kerb
+Mrs S is 76 and mentions at her blood pressure review that she tripped on a kerb two months ago. She was not hurt and got up herself. She is independent and has had no other falls. When she walks to the scales she is slow and unsteady on turning.
+? What does NICE recommend?
+> One fall, no injury needing treatment, no loss of consciousness, able to get up, and no frailty: she does not meet the criteria for a comprehensive falls assessment.
+> NICE asks for an assessment of gait and balance, and hers is impaired. Offer a falls prevention exercise programme and consider a home hazard assessment.
+> Use the visit to check lying and standing blood pressure, review her medicines and vision, and assess her fracture risk.
+
+@quiz
+Q What does NICE NG249 say about falls risk prediction tools?
+- Use one at every annual review
+- Use one for people over 80
++ Do not use them to predict a person's risk of falling
+- Use one before any exercise referral
+= NICE advises against prediction tools and bases decisions on fall history, frailty and gait and balance.
+
+Q Which person does NOT meet the criteria for a comprehensive falls assessment?
+- A man of 70 who has fallen twice this year
+- A woman of 82 living with frailty who fell once
+- A man of 68 who could not get up after a fall
++ A woman of 75 with one fall, no injury and normal gait and balance
+= One fall with no injury, no loss of consciousness, ability to get up, no frailty and normal gait and balance leads to advice on activity. The other three each meet a criterion.
+
+Q What is NICE's position on vitamin D in falls prevention?
+- Offer high-dose vitamin D to everyone who has fallen
++ Encourage NHS advice for bone and muscle health; evidence that it reduces falls is insufficient
+- Do not take vitamin D after a fall
+- Measure vitamin D before any exercise programme
+= NICE found insufficient evidence that vitamin D lowers falls risk and directs people to general NHS advice.
+
+Q Which residents of a care home should be offered a comprehensive falls assessment?
+- Those who have fallen twice
+- Those over 85
++ All residents
+- Those with dementia
+= NICE recommends comprehensive falls assessment and management for all people in residential care and all hospital inpatients covered by the guideline.
+
+@src
+- [NICE NG249: falls, assessment and prevention in older people and in people 50 and over at higher risk](https://www.nice.org.uk/guidance/ng249) | Published 29 April 2025
+- [NICE: new guideline will help cut falls and related hospital admissions](https://www.nice.org.uk/news/articles/new-guideline-will-help-cut-falls-and-related-hospital-admissions-for-older-and-at-risk-people)
+- [NICE CKS: falls, risk assessment](https://cks.nice.org.uk/topics/falls-risk-assessment/) | Companion reading
+@reflect Where can you refer today for a falls prevention exercise programme, and how long is the wait?
+
+@module eol | Falls and end of life | End-of-life care and advance care planning | 25
+@lead Identifying the last phase of life in frailty, planning ahead, care in the last days, and what has changed in death certification and the law.
+@obj
+- Identify people who may be approaching the end of life
+- Apply the universal principles for advance care planning
+- State the legal duties around resuscitation decisions
+- Follow NICE recommendations for care in the last days of life
+- Describe death certification since September 2024
+
+## Recognising the last phase
+[NICE NG142](https://www.nice.org.uk/guidance/ng142) asks services to have systems for identifying adults who may be approaching the end of life, using tools such as the Gold Standards Framework or [SPICT](https://www.spict.org.uk/). The group includes people with advanced progressive conditions and people with frailty and coexisting conditions who are at increased risk of dying within 12 months.
+
+In frailty the decline is gradual and the point of change is hard to see. Prompts include rising dependence, weight loss, repeated infections or admissions, and a Clinical Frailty Scale score of 7 or more.
+
+Once a person is identified, NICE asks for a holistic needs assessment, attention to carers, a review of current treatments, and coordination of care, usually through general practice. Out of hours, people should be able to reach a professional who can see their records and plan, an advice line, and a pharmacy that stocks medicines for symptom control.
+
+## Advance care planning
+The [universal principles](https://www.england.nhs.uk/wp-content/uploads/2022/03/universal-principles-for-advance-care-planning.pdf) (2022) describe a voluntary process of discussion about preferences and priorities for future care.
+
+- The person is central to developing and agreeing the plan, and decides who else is involved
+- Conversations are personalised and focus on what matters to the person
+- Outcomes are agreed through shared decision-making
+- The person has a plan that can be shared
+- The person can review and revise it
+- Anyone involved can speak up if the principles are not being followed
+
+|Output|Legal status
+|Advance statement of wishes|Not binding; must be taken into account
+|Advance decision to refuse treatment|Binding if valid and applicable
+|Lasting power of attorney for health and welfare|The attorney decides, within the authority given
+|Emergency care and treatment plan, such as [ReSPECT](https://www.resus.org.uk/respect)|Clinical recommendations to guide decisions in an emergency
+
+[NICE NG108](https://www.nice.org.uk/guidance/ng108) advises offering the discussion after a diagnosis of a life-limiting condition, recording it at the time, sharing it with consent and reviewing it. NICE NG142 asks that the person holds a copy.
+
+## Resuscitation decisions
+A decision not to attempt cardiopulmonary resuscitation is a clinical one. The courts have set duties around it:
+- the patient must be involved in the decision unless doing so would cause them physical or psychological harm (Tracey, 2014)
+- where the patient lacks capacity, those close to them must be consulted where practicable (Winspear, 2015)
+
+A decision applies to cardiopulmonary resuscitation only and has no bearing on other treatment.
+
+## The last days of life
+[NICE NG31](https://www.nice.org.uk/guidance/ng31) covers care once a person may be dying.
+
+- **Recognition:** look for agitation, Cheyne-Stokes breathing, falling consciousness, mottled skin, noisy secretions, and increasing fatigue and loss of appetite. Where there is uncertainty, review at least every 24 hours and seek experienced advice
+- **Hydration:** support drinking, give mouth care, and discuss clinically assisted hydration, whose effect on length of life is uncertain. Consider a trial where thirst or delirium is distressing, and review at least every 12 hours
+- **Medicines:** stop those that give no symptomatic benefit. Avoid intramuscular injections; use the subcutaneous route. Consider a syringe pump when more than two or three "as required" doses are given in 24 hours
+- **Anticipatory prescribing:** individualise it, prescribe early, and specify the indication, dose and route for each medicine
+
+|Symptom|NICE recommendation
+|Breathlessness|Treat reversible causes. Consider an opioid, a benzodiazepine or both. Do not start oxygen routinely; offer it for symptomatic hypoxaemia
+|Anxiety, agitation, delirium|Look for causes such as retention or pain. Consider a benzodiazepine for anxiety or agitation, or an antipsychotic for delirium or agitation
+|Noisy secretions|Consider a trial of an antimuscarinic such as hyoscine butylbromide or glycopyrronium; reassess at least every 12 hours
+|Nausea and vomiting in bowel obstruction|Hyoscine butylbromide first; octreotide if no improvement in 24 hours
+
+Seek specialist palliative care advice when symptoms do not respond promptly.
+
+## After death
+In England and Wales, since 9 September 2024:
+- a medical examiner scrutinises every death that is not investigated by a coroner
+- any doctor who attended the person in their lifetime can complete the certificate; the rule about having seen the patient in the last 28 days has gone
+- the certificate records ethnicity (from the medical record), pregnancy and implanted devices
+- the 5 days for registration start when the registrar receives the certificate from the medical examiner
+
+Scotland and Northern Ireland have their own arrangements ([Department of Health and Social Care](https://www.gov.uk/government/publications/changes-to-the-death-certification-process/an-overview-of-the-death-certification-reforms)).
+
+## Assisted dying
+Assisted dying remains unlawful throughout the UK. In Scotland the Assisted Dying for Terminally Ill Adults Bill was voted down at its final stage on 17 March 2026. In England and Wales the Terminally Ill Adults (End of Life) Bill ran out of time in the House of Lords when the session ended in April 2026; a reintroduced bill was defeated at second reading in the Commons on 11 September 2026 ([House of Commons Library](https://commonslibrary.parliament.uk/terminally-ill-adults-end-of-life-bills/)). Patients will continue to ask about it, and the question is often a way of raising fears about dying that can be addressed.
+
+@case "What happens next?"
+Mrs R is 91, lives in a care home and has advanced dementia with a Clinical Frailty Scale score of 8. She has her third chest infection in four months and is eating very little. Her son asks what happens next. There is no advance care plan.
+? How do you respond?
+> She is in the last months of life and may be in the last weeks. Say so plainly and kindly, and explain the uncertainty.
+> She cannot take part in planning, so decisions are made in her best interests. Ask whether there is a health and welfare attorney or an advance decision, and ask her son what she valued and would have wanted. Discuss whether admission would help her, record an emergency care plan and make a resuscitation decision after consulting him.
+> Review her medicines and stop those that no longer help. Agree with staff on comfort feeding and mouth care; tube feeding is not recommended in severe dementia. Prescribe anticipatory medicines individually, and make sure the out-of-hours service can see the plan.
+
+@quiz
+Q What is the legal status of an advance statement of wishes?
+- It is binding on clinicians
++ It is not binding and must be taken into account
+- It has no relevance once capacity is lost
+- It must be registered to count
+= An advance statement records preferences and must be considered in best interests decisions. An advance decision to refuse treatment is the binding instrument.
+
+Q A competent patient is to have a decision not to attempt resuscitation recorded. What did the Court of Appeal decide in Tracey (2014)?
+- The decision need not be discussed with the patient
+- The family must agree
++ The patient must be involved unless that would cause physical or psychological harm
+- The decision must be approved by a court
+= There is a presumption in favour of involving the patient. Distress alone does not remove the duty; the threshold is harm.
+
+Q Which route does NICE NG31 advise against for medicines in the last days of life?
+- Subcutaneous
++ Intramuscular
+- Sublingual
+- Oral, where the person can swallow
+= NICE says intramuscular injections should not be given; the subcutaneous route is used when oral medicines are not possible.
+
+Q A dying woman is breathless with normal oxygen saturation. What does NICE NG31 advise about oxygen?
+- Start it routinely for comfort
++ Do not start it routinely; offer it only for known or suspected symptomatic hypoxaemia
+- Give it only by mask
+- Give it only in hospital
+= Oxygen is not started routinely. NICE advises considering an opioid, a benzodiazepine or both for breathlessness.
+
+Q Which statement about death certification in England and Wales is correct?
+- A doctor must have seen the patient within 14 days to certify
+- A doctor must have seen the patient within 28 days to certify
++ A doctor who attended the patient in their lifetime can certify, and a medical examiner scrutinises the certificate
+- Only a medical examiner can complete the certificate
+= Since 9 September 2024 the 28-day rule no longer applies, and medical examiner scrutiny is required for all deaths not investigated by a coroner.
+
+@src
+- [NICE NG142: end of life care for adults, service delivery](https://www.nice.org.uk/guidance/ng142)
+- [NICE NG31: care of dying adults in the last days of life](https://www.nice.org.uk/guidance/ng31)
+- [Universal principles for advance care planning](https://www.england.nhs.uk/wp-content/uploads/2022/03/universal-principles-for-advance-care-planning.pdf) | March 2022
+- [NICE NG108: decision-making and mental capacity](https://www.nice.org.uk/guidance/ng108)
+- [Resuscitation Council UK: ReSPECT](https://www.resus.org.uk/respect)
+- [An overview of the death certification reforms](https://www.gov.uk/government/publications/changes-to-the-death-certification-process/an-overview-of-the-death-certification-reforms)
+- [House of Commons Library: Terminally Ill Adults (End of Life) Bills](https://commonslibrary.parliament.uk/terminally-ill-adults-end-of-life-bills/)
+@reflect Which of your patients with severe frailty has no recorded plan, and who is best placed to start the conversation?

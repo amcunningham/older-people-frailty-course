@@ -1,0 +1,344 @@
+@module cardio | Long-term conditions | Cardiovascular medicine in older people | 25
+@lead Blood pressure, atrial fibrillation, lipids and heart failure: what NICE recommends for people aged 80 and over and for those living with frailty.
+@obj
+- Apply NICE blood pressure thresholds and targets for people aged 80 and over
+- Measure and act on postural hypotension
+- Make anticoagulation decisions in atrial fibrillation for older people who fall
+- Describe the 2025 changes to heart failure treatment
+
+## Blood pressure
+[NICE NG136](https://www.nice.org.uk/guidance/ng136) sets different figures at age 80.
+
+|Measure|Under 80|80 and over
+|Clinic target|Below 140/90 mmHg|Below 150/90 mmHg
+|Home or ambulatory target|Below 135/85 mmHg|Below 145/85 mmHg
+|Stage 1 hypertension|Treatment depends on cardiovascular risk and organ damage|Consider treatment if clinic pressure is over 150/90 mmHg
+
+For people of any age with frailty or multimorbidity, NICE asks for clinical judgement. A calcium-channel blocker is step 1 for people aged 55 or over without type 2 diabetes.
+
+**Postural hypotension.** Measure standing pressure in people with hypertension who are aged 80 or over, have type 2 diabetes, or have falls or postural dizziness. Since the 2023 update the method is: measure with the person lying down (seated if that is impractical), then again after at least 1 minute of standing. A fall of 20 mmHg or more systolic, or 10 mmHg or more diastolic, is significant. If it is present:
+- review medicines and look for other causes
+- manage falls risk
+- use standing pressure for later measurements and treat to a target based on it
+- consider referral if symptoms persist
+
+## Atrial fibrillation
+[NICE NG196](https://www.nice.org.uk/guidance/ng196) recommends a 12-lead ECG for anyone with an irregular pulse.
+
+- Assess stroke risk with CHA2DS2-VASc. Offer a direct oral anticoagulant at a score of 2 or more, and consider one for men with a score of 1
+- Assess bleeding risk with ORBIT, which scores older age, low haemoglobin, bleeding history, reduced kidney function and antiplatelet treatment. Use it to find and correct modifiable risks
+- NICE says age or risk of falls alone should not be a reason to withhold anticoagulation
+- Aspirin alone is not offered for stroke prevention
+- Review the need for anticoagulation and its quality at least once a year
+
+Dose depends on the drug, age, weight and renal function; calculate creatinine clearance for dosing. For rate control NICE recommends a beta-blocker (other than sotalol) or a rate-limiting calcium-channel blocker, and digoxin alone for people with non-paroxysmal atrial fibrillation who do little or no exercise.
+
+## Lipids
+[NICE NG238](https://www.nice.org.uk/guidance/ng238) uses QRISK3 for people aged 25 to 84 and treats people aged 85 or over as at increased risk because of age alone.
+
+- **Primary prevention:** offer atorvastatin 20 mg at a 10-year risk of 10% or more
+- **Aged 85 and over:** consider atorvastatin 20 mg, while weighing factors that may make treatment inappropriate: other conditions, multiple medicines, frailty, life expectancy and the person's preference
+- **Secondary prevention:** offer atorvastatin 80 mg, or a lower dose where there are interactions, a high risk of adverse effects or the person prefers it. Targets are LDL cholesterol of 2.0 mmol/L or less, or non-HDL cholesterol of 2.6 mmol/L or less
+
+In the last phase of life, continuing a statin is a decision to share with the person.
+
+## Heart failure
+!new [NICE NG106](https://www.nice.org.uk/guidance/ng106) was updated in September 2025. For heart failure with reduced ejection fraction (40% or less) NICE now recommends offering four medicines: an ACE inhibitor, a beta-blocker, a mineralocorticoid receptor antagonist and an SGLT2 inhibitor.
+
+|Type|Ejection fraction|Recommendation
+|Reduced|40% or less|Offer all four. If symptoms continue on maximum tolerated doses, consider replacing the ACE inhibitor with sacubitril valsartan
+|Mildly reduced|41% to 49%|Consider an ACE inhibitor, beta-blocker, mineralocorticoid receptor antagonist and SGLT2 inhibitor
+|Preserved|50% or more|Consider a mineralocorticoid receptor antagonist and an SGLT2 inhibitor
+
+The order, starting doses and speed of titration are individualised on the history, examination, frailty, prognosis and the person's preference.
+
+**Diagnosis.** NT-proBNP above 2,000 ng/L needs specialist assessment and echocardiography within 2 weeks; 400 to 2,000 ng/L within 6 weeks. Below 400 ng/L in an untreated person makes heart failure less likely.
+
+**Monitoring.** Check renal function and electrolytes before starting an ACE inhibitor, angiotensin receptor blocker, sacubitril valsartan or mineralocorticoid receptor antagonist; 1 to 2 weeks after starting and after each dose increase; then every 3 to 6 months. Measure blood pressure before and after each increase. Use diuretics at the lowest dose that controls congestion.
+
+**Iron.** Consider intravenous iron when haemoglobin is below 150 g/L with transferrin saturation below 20% or ferritin below 100 ng/mL.
+
+!pp In frailty, add medicines one at a time and watch standing blood pressure, sodium, potassium and renal function. SGLT2 inhibitors are usually paused during acute dehydrating illness. NICE says prognostic risk tools should not decide who is referred for palliative care.
+
+@case An irregular pulse
+Mrs N is 87, has a Clinical Frailty Scale score of 5 and has fallen twice this year. You find an irregular pulse and the ECG confirms atrial fibrillation at 84 beats per minute. Her clinic blood pressure is 152/78 mmHg on amlodipine. Her daughter is worried about "blood thinners" because of the falls.
+? What do you advise?
+> Her CHA2DS2-VASc score is at least 3 (age 75 or over scores 2, female sex 1), so NICE recommends offering a direct oral anticoagulant. Falls risk alone is not a reason to withhold it. Use ORBIT to look for correctable bleeding risks: anaemia, renal function, and any aspirin or NSAID.
+> Choose the dose from her age, weight and creatinine clearance. Her rate needs no treatment at present.
+> Two falls in a year meet the NICE criteria for a comprehensive falls assessment. Measure lying and standing pressure before changing treatment; her target at 87 is below 150/90 mmHg, and with a significant postural drop the target is based on standing pressure.
+
+@quiz
+Q What is the NICE clinic blood pressure target for a person aged 80 or over?
+- Below 130/80 mmHg
+- Below 140/90 mmHg
++ Below 150/90 mmHg
+- Below 160/90 mmHg
+= The clinic target is below 150/90 mmHg at age 80 and over, and below 145/85 mmHg for home or ambulatory readings, with clinical judgement in frailty.
+
+Q Which result defines significant postural hypotension in NICE NG136?
+- A systolic fall of 10 mmHg after 3 minutes of standing
++ A systolic fall of 20 mmHg or more, or a diastolic fall of 10 mmHg or more, after at least 1 minute of standing
+- Any fall in systolic pressure with dizziness
+- A standing systolic pressure below 100 mmHg
+= The 2023 update set these thresholds, measured lying first where practical and then after at least 1 minute of standing.
+
+Q Which bleeding risk tool does NICE NG196 recommend in atrial fibrillation?
+- HAS-BLED
++ ORBIT
+- ATRIA
+- QBleed
+= NICE recommends ORBIT, used before starting anticoagulation and at review.
+
+Q Following the 2025 update to NICE NG106, which medicines are offered for heart failure with reduced ejection fraction?
+- An ACE inhibitor and a beta-blocker, adding others only if symptoms persist
++ An ACE inhibitor, a beta-blocker, a mineralocorticoid receptor antagonist and an SGLT2 inhibitor
+- Sacubitril valsartan and digoxin
+- A loop diuretic alone
+= All four classes are now offered. The order and pace are individualised, taking frailty into account.
+
+Q What does NICE NG238 advise for primary prevention at age 85 and over?
+- Do not offer statins
+- Offer atorvastatin 80 mg
++ Consider atorvastatin 20 mg, weighing frailty, other conditions, medicines and life expectancy
+- Use QRISK3 to decide
+= QRISK3 applies up to age 84. At 85 and over NICE advises considering atorvastatin 20 mg with attention to factors that may make treatment inappropriate.
+
+@src
+- [NICE NG136: hypertension in adults](https://www.nice.org.uk/guidance/ng136) | Postural hypotension updated November 2023
+- [NICE NG196: atrial fibrillation](https://www.nice.org.uk/guidance/ng196)
+- [NICE NG238: cardiovascular disease, risk assessment and reduction, including lipid modification](https://www.nice.org.uk/guidance/ng238)
+- [NICE NG106: chronic heart failure in adults](https://www.nice.org.uk/guidance/ng106) | Updated 3 September 2025
+@reflect How often is standing blood pressure recorded for your patients aged 80 and over who take antihypertensives?
+
+@module bloods | Managing blood results | Blood results: kidney injury, low sodium and myelodysplasia | 25
+@lead Three results that arrive often in older patients, with the thresholds and response times that apply in primary care.
+@obj
+- Respond to an acute kidney injury warning in the recommended time
+- Classify hyponatraemia and decide who needs admission
+- Work up hyponatraemia in primary care and recognise the pattern of SIADH
+- Recognise when a blood count suggests myelodysplasia
+
+## Acute kidney injury
+[NICE NG148](https://www.nice.org.uk/guidance/ng148) detects acute kidney injury by any of: a rise in creatinine of 26 micromol/L or more within 48 hours; a rise of 50% or more within 7 days; or urine output below 0.5 mL/kg/hour for more than 6 hours.
+
+Laboratories issue warning stages. [Think Kidneys guidance](https://www.thinkkidneys.nhs.uk/aki/wp-content/uploads/sites/2/2018/11/Nov18-Primary-Care-Best-Practice-Guidance.pdf) gives response times for primary care.
+
+|Warning stage|Creatinine|Stable context|Acute illness
+|1|1.5 times baseline or more|Review within 72 hours|Review within 24 hours
+|2|2 times baseline or more|Review within 24 hours|Review within 6 hours
+|3|3 times baseline or more|Review within 6 hours|Consider immediate admission
+
+Review sooner with poor oral intake or urine output, potassium of 6.0 mmol/L or more, stage 4 or 5 kidney disease, a transplant, frailty with other conditions, or suspected obstruction. Potassium of 6.5 mmol/L or more needs immediate hospital assessment. [NICE QS76](https://www.nice.org.uk/guidance/qs76) asks for review within 6 hours of a stage 3 warning. The table does not apply to people receiving end of life care.
+
+**At review**
+- Is this acute, or progression of chronic disease? If the baseline is unclear, repeat creatinine within 48 to 72 hours
+- Look for sepsis, hypotension (systolic below 90 mmHg, or 40 mmHg below usual) and volume depletion
+- Review NSAIDs, ACE inhibitors, angiotensin receptor blockers and diuretics, and withhold them if the person is volume depleted
+- Dipstick the urine for blood, protein, leucocytes, nitrites and glucose. Blood and protein without infection suggests nephritis
+- Consider obstruction. NICE advises ultrasound within 24 hours when no cause is found or obstruction is possible
+
+NICE advises discussion with nephrology within 24 hours for stage 3 injury, no clear cause, a poor response to treatment, complications, a possible diagnosis such as vasculitis, glomerulonephritis or myeloma, a transplant, or stage 4 or 5 kidney disease. Loop diuretics are not a treatment for acute kidney injury.
+
+**Afterwards.** Code the episode, decide which medicines restart and when, and check eGFR and urine albumin to creatinine ratio. [NICE NG203](https://www.nice.org.uk/guidance/ng203) advises monitoring for chronic kidney disease for at least 3 years after acute kidney injury, even when eGFR has returned to baseline.
+
+## Hyponatraemia
+UK primary care guidance, including NICE CKS, classifies serum sodium as mild (130 to 135 mmol/L), moderate (125 to 129) or severe (below 125). Onset within 48 hours is acute; unknown duration is treated as chronic. Mild chronic hyponatraemia is associated with falls, unsteady gait, poorer cognition and osteoporosis.
+
+**Arrange admission** for sodium below 125 mmol/L; for 125 to 129 mmol/L with symptoms or acute onset; and for volume depletion that needs intravenous fluid. Discuss suspected adrenal insufficiency urgently. Severe or chronic hyponatraemia must be corrected slowly under supervision, because rapid correction risks osmotic demyelination.
+
+**Work-up in primary care** ([NHS Lothian](https://apps.nhslothian.scot/refhelp/?p=25616)):
+- repeat the sodium to confirm, unless severe or acute
+- check glucose; hyperglycaemia lowers measured sodium
+- assess volume status and the urea to creatinine ratio
+- thyroid function and an 8 to 9 am cortisol
+- paired serum and urine osmolality, and urine sodium
+- chest X-ray where malignancy is possible
+
+|Finding|Interpretation
+|Plasma osmolality below 275, urine osmolality above 100 mosm/kg, urine sodium above 30 mmol/L, clinically euvolaemic|SIADH, once hypothyroidism, adrenal insufficiency, renal impairment and diuretics are excluded
+|Urine osmolality below 100 mosm/kg|Excess water intake
+|Normal plasma osmolality|Pseudohyponatraemia: check protein and triglycerides
+
+**Medicines.** The commonest culprits are thiazide and thiazide-like diuretics, SSRIs, antipsychotics, trimethoprim and carbamazepine. Loop diuretics, ACE inhibitors, proton pump inhibitors, opioids and other anticonvulsants are less common causes. Stop the likely medicine where it is safe to do so and repeat sodium in 2 weeks, or sooner if concerned. SIADH without an explanation should prompt a search for malignancy.
+
+## Myelodysplasia
+Myelodysplastic syndromes, now also called myelodysplastic neoplasms, are clonal bone marrow disorders that produce abnormal blood cells. They occur mainly in older people. The result is anaemia, infection or bleeding, and some people progress to acute myeloid leukaemia.
+
+In general practice the clue is an unexplained macrocytic anaemia, or more than one low cell line. Before referral:
+- check vitamin B12, folate, reticulocytes, a blood film, liver and thyroid function
+- ask about alcohol
+- review medicines such as methotrexate, azathioprine and hydroxycarbamide
+
+A persistent unexplained cytopenia needs haematology advice. Diagnosis rests on bone marrow examination and genetic tests, and a risk score guides treatment. For people living with frailty, haematologists may defer a marrow examination where the result would not change management; advice is still useful.
+
+Treatment ranges from monitoring and transfusion to erythropoiesis-stimulating agents, lenalidomide for disease with a 5q deletion ([NICE TA322](https://www.nice.org.uk/guidance/ta322)), azacitidine for higher-risk disease ([NICE TA218](https://www.nice.org.uk/guidance/ta218)) and, for a few, stem cell transplantation.
+
+!pp For a patient with known myelodysplasia: fever with a low neutrophil count is an emergency; review antiplatelets and anticoagulants with haematology when platelets are low; regular transfusion leads to iron overload; and the course of the disease makes advance care planning relevant.
+
+[NICE NG12](https://www.nice.org.uk/guidance/ng12) advises a full blood count within 48 hours for adults with features of leukaemia such as pallor, persistent fatigue, unexplained fever, unexplained infection, bruising, bleeding, petechiae, generalised lymphadenopathy or hepatosplenomegaly.
+
+@case A call from the laboratory
+Mr P is 84. His creatinine is 182 micromol/L (96 three months ago), potassium 5.6 mmol/L and sodium 128 mmol/L. He takes ramipril, furosemide and indapamide, has been buying ibuprofen for his knee, and has had diarrhoea and vomiting for three days.
+? How quickly do you act, and what do you do?
+> Creatinine is 1.9 times baseline: a stage 1 warning in an acutely ill man, so review within 24 hours, and today given his age, medicines and the low sodium.
+> Assess for sepsis, check lying and standing pressure and hydration, and dipstick his urine. Stop ibuprofen and withhold ramipril, furosemide and indapamide while he is volume depleted.
+> Sodium of 128 mmol/L is moderate and probably acute, with volume depletion and a thiazide-like diuretic. If he has symptoms, cannot drink, or is hypotensive, admit him. If he stays at home, repeat bloods within 24 to 48 hours.
+> Afterwards: code the episode, decide what restarts (the case for indapamide is weak), advise him about NSAIDs, and monitor for chronic kidney disease for at least 3 years.
+
+@quiz
+Q Which change in creatinine meets the NICE definition of acute kidney injury?
+- A rise of 10 micromol/L within a week
++ A rise of 26 micromol/L or more within 48 hours
+- Any value above the reference range
+- A rise of 20% within a month
+= The criteria are a rise of 26 micromol/L or more within 48 hours, a rise of 50% or more within 7 days, or urine output below 0.5 mL/kg/hour for more than 6 hours.
+
+Q A stage 3 warning arrives for a care home resident who is acutely unwell. What does Think Kidneys guidance advise?
+- Repeat the test in 72 hours
+- Review within 24 hours
++ Consider immediate admission
+- Stop all medicines and review in a week
+= For stage 3 with acute illness the guidance is to consider immediate admission. The table does not apply to people receiving end of life care, where the decision follows the person's care plan.
+
+Q A woman of 80 has recovered from acute kidney injury and her eGFR is back to baseline. What does NICE NG203 advise?
+- No follow-up is needed
+- One repeat test at 3 months
++ Monitoring for chronic kidney disease for at least 3 years
+- Referral to nephrology in every case
+= Monitoring continues for at least 3 years, and longer after stage 3 injury, even when eGFR has returned to baseline.
+
+Q Which set of results supports SIADH in a euvolaemic patient with low plasma osmolality?
+- Urine osmolality 80 mosm/kg and urine sodium 10 mmol/L
++ Urine osmolality 350 mosm/kg and urine sodium 45 mmol/L
+- Urine osmolality 90 mosm/kg and urine sodium 60 mmol/L
+- Normal urine osmolality with glucose 25 mmol/L
+= Urine osmolality above 100 mosm/kg with urine sodium above 30 mmol/L fits SIADH once thyroid, adrenal and renal causes and diuretics are excluded. Urine osmolality below 100 suggests excess water intake.
+
+Q A man of 79 has haemoglobin 98 g/L, mean cell volume 108 fL, neutrophils 1.1 and platelets 92. B12, folate, thyroid and liver tests are normal and he drinks no alcohol. What is the next step?
+- Start oral iron
+- Repeat the count in 6 months
++ Seek haematology advice or referral
+- Start vitamin B12 injections
+= Macrocytic anaemia with other low cell lines and no explanation raises the possibility of myelodysplasia and needs haematology input.
+
+@src
+- [NICE NG148: acute kidney injury](https://www.nice.org.uk/guidance/ng148)
+- [Think Kidneys: responding to AKI warning stage test results in primary care](https://www.thinkkidneys.nhs.uk/aki/wp-content/uploads/sites/2/2018/11/Nov18-Primary-Care-Best-Practice-Guidance.pdf)
+- [NICE QS76: acute kidney injury](https://www.nice.org.uk/guidance/qs76) | Updated 2023
+- [NICE NG203: chronic kidney disease](https://www.nice.org.uk/guidance/ng203)
+- [NHS Lothian RefHelp: hyponatraemia](https://apps.nhslothian.scot/refhelp/?p=25616)
+- [NICE CKS: hyponatraemia](https://cks.nice.org.uk/topics/hyponatraemia/) | Companion reading
+- [British Society for Haematology guidelines](https://b-s-h.org.uk/guidelines) | Diagnosis and management of myelodysplastic syndromes, 2021
+@reflect What happens in your practice when an acute kidney injury warning arrives after 5 pm on a Friday?
+
+@module capacity | Law and protection | Capacity, consent and decision-making | 25
+@lead Consent, capacity assessment and best interests, and the 2026 change to the law on deprivation of liberty.
+@obj
+- State what valid consent requires after Montgomery and McCulloch
+- Assess capacity in the order the Supreme Court set out
+- Act lawfully when a person lacks capacity
+- Explain what the June 2026 Supreme Court judgment changed
+
+## Consent
+Consent follows a conversation in which the person is told about material risks and reasonable alternatives. A risk is material if a reasonable person in the patient's position would attach significance to it, or if the doctor knows this patient would (Montgomery, 2015). Which alternatives count as reasonable is a matter of professional judgement (McCulloch, 2023). [GMC guidance](https://www.gmc-uk.org/professional-standards) sets the same expectations.
+
+## The law in each nation
+|Nation|Statute
+|England and Wales|[Mental Capacity Act 2005](https://www.legislation.gov.uk/ukpga/2005/9/contents)
+|Scotland|[Adults with Incapacity (Scotland) Act 2000](https://www.legislation.gov.uk/asp/2000/4/contents); a section 47 certificate authorises treatment
+|Northern Ireland|[Mental Capacity Act (Northern Ireland) 2016](https://www.legislation.gov.uk/nia/2016/18/contents), partly in force; its deprivation of liberty provisions began in 2019
+
+The five principles of the 2005 Act are: presume capacity; take all practicable steps to help the person decide; an unwise decision is not evidence of incapacity; act in the person's best interests; and choose the less restrictive option.
+
+## Assessing capacity
+Capacity relates to one decision at one time. A person is unable to decide if they cannot do one or more of the following:
+- understand the relevant information
+- retain it for long enough to decide
+- use or weigh it
+- communicate the decision
+
+The Supreme Court ([A Local Authority v JB, 2021](https://www.bailii.org/uk/cases/UKSC/2021/52.html)) set the order of the assessment. First ask whether the person can make the decision. Only if they cannot, ask whether that is because of an impairment or disturbance in the functioning of the mind or brain.
+
+[NICE NG108](https://www.nice.org.uk/guidance/ng108) adds:
+- do not base an assessment on a single tool such as the Mini-Mental State Examination
+- information needs to be retained only for as long as the decision takes
+- insight and capacity are different things
+- with executive dysfunction, add observation of how the person manages in practice to what they say at interview
+- record the decision in question, the steps taken to help, the impairment, and why this is incapacity and not an unwise choice
+
+Where capacity fluctuates, as in delirium, defer the decision if it can wait.
+
+## When the person lacks capacity
+Check in this order:
+- **An advance decision to refuse treatment.** It binds if valid and applicable. To refuse life-sustaining treatment it must be written, signed, witnessed and state that it applies even if life is at risk
+- **A lasting power of attorney for health and welfare.** It must be registered, operates only once the person lacks capacity, and covers life-sustaining treatment only if the person chose that option. A property and financial affairs attorney has no authority over treatment
+- **A court-appointed deputy**
+- **Otherwise, a best interests decision** by the person responsible for the treatment. Consider the person's past and present wishes, feelings, beliefs and values; consult family, carers and any attorney; and choose the less restrictive option
+
+An independent mental capacity advocate must be instructed for serious medical treatment or a long-term move when there is nobody appropriate to consult. An advance statement of wishes does not bind, and must be taken into account.
+
+## Deprivation of liberty after June 2026
+!new On 2 June 2026 the Supreme Court unanimously overruled its 2014 Cheshire West decision ([2026] UKSC 16). The "acid test" of continuous supervision and control with no freedom to leave no longer decides whether a person is deprived of their liberty.
+
+The court restored an assessment of the person's actual situation: the type, duration, effects and manner of the restrictions; the setting; their purpose; and whether the person objects, complies or tries to leave. It also held that a person who lacks capacity under the Act may still give valid consent to their living arrangements if they have a basic awareness of them and can show whether they are content ([Browne Jacobson summary](https://www.brownejacobson.com/insights/supreme-court-overrules-cheshire-west-deprivation-of-liberty-reshaped)).
+
+|Deprivation of liberty less likely|More likely
+|The person is content and can show it|The person objects, is distressed or tries to leave
+|Restrictions are for safety or necessary treatment in an ordinary care setting|Physical restraint or force is used
+|Arrangements match the person's wishes and feelings|Sedating medicines are given, including antipsychotics
+
+For visiting clinicians this gives legal weight to ordinary clinical records. Document the person's wishes and feelings about where they live, any objection or distress, any restraint, and the reason for every sedating medicine.
+
+In England and Wales the Deprivation of Liberty Safeguards remain the statutory process, and legal advice since the judgment has been to review existing authorisations against the new test. The Liberty Protection Safeguards passed in 2019 have not been brought into force; in October 2025 the government [announced a consultation](https://www.gov.uk/government/news/improved-safeguarding-and-protections-for-vulnerable-people) on them and on a revised Code of Practice. Check for current government guidance before advising a care home.
+
+@case A refusal and an attorney
+Mrs L is 88 and has moderate dementia. You diagnose pneumonia at home and advise admission. She says she will not go. Her daughter says she holds power of attorney "for everything" and that her mother must be admitted.
+? How do you proceed?
+> Assess Mrs L's capacity for this decision. Explain simply what is wrong, what hospital offers and what staying at home means, and see whether she can understand, retain, weigh and communicate. If she can, her refusal stands, and you plan treatment at home.
+> If she cannot, establish what the daughter holds. A registered health and welfare attorney makes the decision in her mother's best interests. A property and financial affairs attorney does not; then the decision is yours, made in best interests after consulting her daughter.
+> Either way, her objection and her past wishes must be weighed. Ask whether the less restrictive option of treatment at home, with a clear plan for deterioration, would serve her. Record the assessment and the reasons.
+
+@quiz
+Q After the Supreme Court's decision in JB (2021), what is the first question in a capacity assessment?
+- Does the person have a diagnosis affecting the mind or brain?
++ Is the person able to make this decision?
+- Is the decision a wise one?
+- Does the family agree?
+= The functional question comes first. The link to an impairment of the mind or brain is considered only if the person is unable to decide.
+
+Q What makes an advance decision to refuse life-sustaining treatment valid?
+- A verbal statement to a relative
+- A note in the GP record
++ A written, signed and witnessed document stating that it applies even if life is at risk
+- Registration with the Office of the Public Guardian
+= These formalities are required for life-sustaining treatment. Other advance decisions may be verbal, though a written record is advisable.
+
+Q Which statement reflects NICE NG108?
+- A Mini-Mental State Examination score below 20 establishes incapacity
++ Information needs to be retained only for as long as the decision takes
+- Lack of insight means lack of capacity
+- Capacity, once lost, need not be reassessed
+= NICE advises against relying on a single tool, distinguishes insight from capacity, and notes that retention need last only for the time needed to decide.
+
+Q What did the Supreme Court decide in June 2026?
+- The Deprivation of Liberty Safeguards were abolished
++ The Cheshire West acid test was overruled in favour of an assessment of the person's actual situation
+- People who lack capacity can never consent to their living arrangements
+- The Liberty Protection Safeguards came into force
+= The court overruled Cheshire West and held that a person lacking capacity may still give valid consent to their arrangements if they have basic awareness and can show contentment.
+
+Q A son holds a registered property and financial affairs lasting power of attorney for his father, who lacks capacity. Can he consent to surgery on his father's behalf?
+- Yes, any registered attorney can
++ No; a health and welfare power is needed for treatment decisions
+- Yes, if two doctors agree
+- Only if the surgery is urgent
+= The two kinds of power are separate. Without a health and welfare attorney, the clinician makes a best interests decision and consults the son.
+
+@src
+- [Mental Capacity Act 2005](https://www.legislation.gov.uk/ukpga/2005/9/contents)
+- [NICE NG108: decision-making and mental capacity](https://www.nice.org.uk/guidance/ng108)
+- [A Local Authority v JB, UKSC 52 (2021)](https://www.bailii.org/uk/cases/UKSC/2021/52.html)
+- [Browne Jacobson: Supreme Court overrules Cheshire West](https://www.brownejacobson.com/insights/supreme-court-overrules-cheshire-west-deprivation-of-liberty-reshaped) | Summary of UKSC 16 (2026)
+- [Hill Dickinson: a fundamental change to the definition of deprivation of liberty](https://www.hilldickinson.com/our-view/articles/a-fundamental-change-to-the-definition-of-deprivation-of-liberty-cheshire-west-2/)
+- [Department of Health and Social Care: consultation on Liberty Protection Safeguards announced](https://www.gov.uk/government/news/improved-safeguarding-and-protections-for-vulnerable-people) | October 2025
+@reflect Look at your last recorded capacity assessment. Does it name the decision and say why the person could not make it?

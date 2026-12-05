@@ -1,0 +1,265 @@
+@module dementia | Long-term conditions | Dementia | 25
+@lead Assessment in primary care, what NICE recommends for medicines and for distress, and where the new antibody treatments stand.
+@obj
+- Carry out the initial assessment NICE sets for non-specialist settings
+- State which medicines NICE recommends for each type of dementia, and what primary care may start
+- Manage agitation and distress in line with NICE, including the criteria for antipsychotics
+- Explain the current NHS position on lecanemab and donanemab
+
+## Initial assessment
+[NICE NG97](https://www.nice.org.uk/guidance/ng97) asks for a history of cognitive, behavioural and psychological symptoms and their effect on daily life, taken from the person and, where possible, from someone who knows them well. If dementia is still suspected:
+- examine the person
+- request blood and urine tests to exclude reversible causes of cognitive decline
+- use a validated brief cognitive test: the 10-point cognitive screener, 6CIT, 6-item screener, Memory Impairment Screen, Mini-Cog or Test Your Memory
+
+!pp NICE states that a normal score on a cognitive test does not rule out dementia. Informant questionnaires such as the IQCODE can add to the history.
+
+Look for delirium, depression, sensory impairment and medicines that impair cognition, and reduce anticholinergic medicines where possible. Then refer to a specialist diagnostic service. Suspected rapidly progressive dementia goes to neurology.
+
+## After diagnosis
+NICE asks that people are given information on their type of dementia, their legal rights, research they could join, and driving: they must tell the [DVLA](https://www.gov.uk/dementia-and-driving) and their insurer. Offer early and repeated opportunities for advance care planning, covering lasting power of attorney, advance statements, advance decisions to refuse treatment, and preferences for place of care and death.
+
+## Medicines
+|Diagnosis|NICE recommendation
+|Mild to moderate Alzheimer's disease|Donepezil, galantamine or rivastigmine as monotherapy
+|Moderate Alzheimer's disease|Memantine if cholinesterase inhibitors are not tolerated or are contraindicated; consider adding memantine to a cholinesterase inhibitor
+|Severe Alzheimer's disease|Memantine; offer it in addition to a cholinesterase inhibitor
+|Dementia with Lewy bodies, mild to moderate|Offer donepezil or rivastigmine
+|Vascular dementia|Consider these medicines only with suspected co-existing Alzheimer's disease, Parkinson's disease dementia or dementia with Lewy bodies
+|Frontotemporal dementia|Do not offer cholinesterase inhibitors or memantine
+
+A first prescription of a cholinesterase inhibitor or memantine follows specialist advice. One exception matters in general practice: for a person with established Alzheimer's disease who already takes a cholinesterase inhibitor, a primary care prescriber may start memantine without specialist advice. NICE also says cholinesterase inhibitors should not be stopped because of disease severity alone.
+
+!new **Anti-amyloid antibodies.** Lecanemab and donanemab were licensed in the UK in 2024. NICE's final draft guidance in June 2025 did not recommend either for NHS use, judging the benefit too small for the cost. Appeals by both manufacturers were upheld in March 2026 and the [appraisals remain in progress](https://www.nice.org.uk/guidance/indevelopment/gid-ta11220). Neither medicine is routinely available on the NHS.
+
+## Distress, agitation and other symptoms
+Before any treatment for distress, NICE asks for a structured assessment of causes such as pain, delirium and unsuitable care, and for psychosocial and environmental measures first.
+
+Offer an antipsychotic only if the person is at risk of harming themselves or others, or has agitation, hallucinations or delusions that cause severe distress. Use the lowest effective dose for the shortest time, reassess at least every 6 weeks, and stop if there is no clear continuing benefit. In dementia with Lewy bodies and Parkinson's disease dementia, antipsychotics can worsen motor features and cause severe sensitivity reactions.
+
+- **Valproate:** not for agitation or aggression
+- **Depression or anxiety in mild to moderate dementia:** consider psychological treatment; antidepressants are not offered routinely unless there is a pre-existing severe mental health problem
+- **Sleep:** a personalised approach combining sleep hygiene, daylight, exercise and activity; no melatonin for insomnia in Alzheimer's disease
+- **Pain:** use an observational pain tool alongside self-report and reassess after any intervention
+
+## Later stages
+NICE recommends flexible, needs-based palliative care from diagnosis. Before admitting a person with severe dementia to hospital, weigh the medical need against the harms of admission, including delirium and distress in an unfamiliar place, and take account of any advance care plan. Tube feeding is not used routinely in severe dementia.
+
+@case A request for something to calm him
+Mr J, 78, has Alzheimer's disease and lives in a care home. He takes donepezil. For two weeks he has been agitated in the evenings, and staff ask you to prescribe something.
+? How do you respond?
+> Start with causes. Ask what has changed, examine him for pain, constipation, retention and infection, and consider delirium. Review his medicines, the evening routine, noise and staffing.
+> Agree non-drug measures with staff and review their effect. An antipsychotic is justified only if he is at risk of harming himself or others, or is severely distressed by agitation, hallucinations or delusions. If one is started, discuss it with his family or attorney, use the lowest dose and reassess within 6 weeks.
+> Since he has established Alzheimer's disease and takes donepezil, you could start memantine in primary care if his dementia is now moderate or severe.
+
+@quiz
+Q A patient with a year of declining memory scores in the normal range on the 6CIT. What does NICE say?
+- Dementia is excluded
++ A normal score does not rule out dementia
+- Repeat the test in 12 months before referring
+- Refer only if a second test is abnormal
+= NICE states that dementia should not be ruled out solely because of a normal score on a cognitive instrument.
+
+Q When may a primary care prescriber start memantine without specialist advice?
+- In any patient with suspected dementia
+- In vascular dementia
++ In established Alzheimer's disease in a person already taking a cholinesterase inhibitor
+- In frontotemporal dementia
+= NICE allows this for people with an established diagnosis of Alzheimer's disease who already take a cholinesterase inhibitor.
+
+Q How often should an antipsychotic prescribed for distress in dementia be reassessed?
+- Every 3 months
++ At least every 6 weeks
+- Every 6 months
+- Only if side effects occur
+= NICE asks for reassessment at least every 6 weeks, and for the medicine to be stopped if there is no clear continuing benefit.
+
+Q What is the NHS position on lecanemab and donanemab in December 2026?
+- Recommended by NICE for mild Alzheimer's disease
+- Not licensed in the UK
++ Licensed, not recommended in NICE's 2025 final draft guidance, with the appraisals reopened after appeals
+- Available through the Cancer Drugs Fund
+= Both were licensed in 2024. NICE did not recommend them in June 2025; appeals were upheld in March 2026 and the appraisals remain in progress.
+
+@src
+- [NICE NG97: dementia, assessment, management and support](https://www.nice.org.uk/guidance/ng97) | Reviewed October 2025, no change to recommendations
+- [NICE appraisal in development: lecanemab](https://www.nice.org.uk/guidance/indevelopment/gid-ta11220)
+- [DVLA: dementia and driving](https://www.gov.uk/dementia-and-driving)
+- [NICE CKS: dementia](https://cks.nice.org.uk/topics/dementia/) | Companion reading
+@reflect How many of your patients with dementia who take an antipsychotic have had it reviewed in the last 6 weeks?
+
+@module depression | Long-term conditions | Depression in later life | 15
+@lead Recognition, treatment choice and the particular risks of antidepressants in older people.
+@obj
+- Recognise depression in older people and grade its severity as NICE does
+- Offer treatment in line with NICE NG222
+- Prescribe antidepressants with attention to falls, sodium and bleeding
+- Stop antidepressants safely
+
+## Recognition
+Depression in later life often presents with physical symptoms, anxiety, poor sleep, memory complaints, withdrawal or self-neglect. Bereavement, loneliness, pain, physical illness and caring for a partner are common settings.
+
+[NICE NG222](https://www.nice.org.uk/guidance/ng222) advises being alert to depression in people with a long-term physical health problem that limits function, and asking two questions. In the last month, has the person often been bothered by:
+- feeling down, depressed or hopeless
+- having little interest or pleasure in doing things
+
+A yes to either leads to a fuller assessment, including a direct question about thoughts of suicide. NICE grades severity with the PHQ-9: a score below 16 is less severe depression, and 16 or more is more severe.
+
+Depression, dementia and delirium can each resemble the others and often coexist. Check for physical contributors such as thyroid disease, anaemia, hypercalcaemia, alcohol and medicines.
+
+## Treatment
+Treatment is chosen with the person from the options NICE lists, which include guided self-help, cognitive behavioural therapy, behavioural activation, group exercise, counselling, interpersonal therapy and antidepressants.
+
+- **Less severe depression:** NICE says antidepressants should not be offered routinely as first-line treatment unless that is the person's preference
+- **More severe depression:** all the listed treatments, including an antidepressant alone or combined with individual cognitive behavioural therapy, are first-line options
+
+Age is no reason to withhold a referral for psychological therapy.
+
+## Antidepressants in older people
+NICE NG222 asks prescribers to take account of general physical health, other conditions and interactions; to monitor carefully for side effects; and to be alert to an increased risk of falls and fractures and to hyponatraemia, particularly in people taking diuretics.
+
+|Risk|What to do
+|Hyponatraemia|Highest in the first weeks, and with thiazides. Check sodium before starting and again within a few weeks in people at risk
+|Falls and fractures|Start low; ask about dizziness; link to a falls review
+|Bleeding|SSRIs increase bleeding risk, more so with NSAIDs, antiplatelets and anticoagulants. Review the need for the NSAID and consider gastroprotection
+|Anticholinergic effects|Tricyclics cause confusion, constipation, retention and postural hypotension; avoid in frailty
+
+## Review and stopping
+- Benefit should be felt within 4 weeks
+- Continue for at least 6 months after remission, and review continued treatment at least every 6 months
+- Stop by reducing in stages, with smaller steps at lower doses, allowing time to assess each step; this may take weeks or months
+- Paroxetine and venlafaxine have a higher risk of withdrawal symptoms
+
+In mild to moderate depression with mild to moderate dementia, [NICE NG97](https://www.nice.org.uk/guidance/ng97) advises considering psychological treatment and does not support routine antidepressants.
+
+@case Low mood after a loss
+Mr W is 82 and was widowed a year ago. For three months he has had low mood, early waking and little interest in anything, and has lost 4 kg. His PHQ-9 score is 18. He takes bendroflumethiazide and aspirin.
+? What do you discuss with him?
+> A score of 18 is more severe depression. Ask directly about thoughts of suicide. Discuss the first-line options, including an antidepressant with or without cognitive behavioural therapy, and what he would prefer.
+> If he chooses an SSRI, the thiazide raises his risk of hyponatraemia: consider changing it, and check sodium before starting and within a few weeks. Aspirin with an SSRI raises bleeding risk, so review whether he needs it and consider gastroprotection.
+> His weight loss needs assessment in its own right (module 6). Arrange an early review.
+
+@quiz
+Q In NICE NG222, which PHQ-9 score marks the boundary for more severe depression?
+- 10 or more
+- 12 or more
++ 16 or more
+- 20 or more
+= Scores below 16 are classed as less severe depression and scores of 16 or more as more severe.
+
+Q What does NICE say about antidepressants as first-line treatment for less severe depression?
+- They are the preferred option
++ They should not be offered routinely unless the person prefers them
+- They should never be used
+- They should be combined with therapy in every case
+= NICE advises against routine first-line use in less severe depression, with the person's preference as the exception.
+
+Q Which risks does NICE NG222 single out when prescribing antidepressants for older people?
+- Weight gain and diabetes
+- Seizures and serotonin syndrome
++ Falls and fractures, and hyponatraemia, particularly with diuretics
+- Hypertension and stroke
+= The recommendation names falls, fractures and hyponatraemia, and asks for careful monitoring for side effects.
+
+Q After remission on an antidepressant, how long does NICE suggest treatment may need to continue?
+- 4 weeks
+- 3 months
++ At least 6 months
+- Lifelong
+= NICE advises that treatment may need to continue for at least 6 months after remission, with regular review.
+
+@src
+- [NICE NG222: depression in adults, treatment and management](https://www.nice.org.uk/guidance/ng222)
+- [NICE NG97: dementia](https://www.nice.org.uk/guidance/ng97) | Depression and anxiety in dementia
+- [NICE CKS: depression](https://cks.nice.org.uk/topics/depression/) | Companion reading
+@reflect When did you last refer a patient over 80 for psychological therapy?
+
+@module bone | Long-term conditions | Osteoporosis and fragility fracture | 20
+@lead The 2026 NICE guideline on risk assessment, and the treatment framework that applies while NICE's treatment recommendations are awaited.
+@obj
+- Apply the main changes in NICE NG259
+- Select first-line treatment and recognise very high risk
+- Decide when to review, pause or continue a bisphosphonate
+- Avoid the specific hazard of stopping denosumab
+
+## What changed in 2026
+!new [NICE NG259](https://www.nice.org.uk/guidance/ng259), published on 29 July 2026, replaced CG146 on assessing fracture risk. It is the first of two parts; treatment recommendations are to follow.
+
+- Combine a full clinical assessment with a risk tool that gives the 10-year risk of major osteoporotic fracture: FRAX or QFracture, with QFracture for people aged 30 to 39. Use the same tool throughout a person's care
+- Consider a DXA scan when that 10-year risk is 10% or more. This single threshold replaces the earlier approach
+- People aged 30 and over with a hip fracture, a vertebral fracture, or two or more fragility fractures can have DXA without a risk tool first
+- Consider vertebral fracture assessment with DXA in women aged 60 and over and men aged 70 and over
+- Predicted risk alone should not decide whether treatment is appropriate
+- Most people do not need a repeat DXA within 2 years
+- Seek specialist advice for people under 30 and for those with conditions that affect fracture risk, such as hypogonadism, hyperparathyroidism, coeliac disease, myeloma or stage 4 to 5 kidney disease
+
+The [Royal Osteoporosis Society summary](https://theros.org.uk/news/nice-updates-osteoporosis-guidelines-what-you-need-to-know/) describes assessment as offered to adults over 50 after a fragility fracture and to people taking regular glucocorticoids, with others assessed on their risk factors.
+
+## Treatment
+Until NICE publishes its treatment recommendations, the [NOGG guideline](https://www.nogg.org.uk/full-guideline) (updated December 2024) gives the fullest UK framework.
+
+- **First line for high risk:** alendronate 70 mg weekly or risedronate 35 mg weekly, or intravenous zoledronate. Zoledronate is first line after hip fracture
+- **Very high risk:** consider referral for anabolic treatment (teriparatide, abaloparatide or romosozumab). Markers include a vertebral fracture in the last 2 years, two or more vertebral fractures, a T-score of -3.5 or below, or prednisolone 7.5 mg or more daily for 3 months
+- **After a fragility fracture:** start treatment promptly. Where DXA is impractical, for example in frailty, treat on the FRAX-based intervention threshold
+- **Glucocorticoids:** when starting prednisolone 7.5 mg or more daily for 3 months, start bone protection at the same time
+
+## How long to treat
+|Situation|NOGG advice
+|Oral bisphosphonate|Reassess after 5 years
+|Intravenous zoledronate|Reassess after 3 years
+|Continue for longer|Age 70 or over, previous hip or vertebral fracture, prednisolone 7.5 mg or more daily, or a fracture during treatment
+|Lower risk at review|A pause of 18 to 36 months can be considered; reassess 18 months to 3 years later, and after any new fracture
+
+!warn **Denosumab.** Stopping denosumab is followed by rapid bone loss and a risk of multiple vertebral fractures. NOGG advises having a long-term plan before starting, and not stopping without follow-on treatment: intravenous zoledronate 6 months after the last injection. Injections should be given on time every 6 months.
+
+## Calcium, vitamin D and falls
+NOGG advises at least 700 mg of calcium a day, preferably from food, and at least 800 units of vitamin D a day for people with insufficiency or risk factors. Intermittent large doses of vitamin D (60,000 units or more) are not advised.
+
+Fracture prevention and falls prevention belong together. NOGG asks for a falls risk assessment and an exercise programme for those at risk; the NICE falls guideline includes osteoporosis risk in its comprehensive assessment (module 14).
+
+## Vertebral fractures
+Most are never diagnosed. Height loss, new kyphosis or an episode of acute back pain in an older person should prompt imaging. A vertebral fracture places the person in a higher risk group and, under NG259, allows DXA without a prior risk score.
+
+@case A wrist fracture
+Mrs G is 83 and has a Clinical Frailty Scale score of 5. Last month she tripped at home and broke her wrist, which was treated in plaster. She has had no assessment of her bones.
+? What should follow?
+> She has had a fragility fracture and needs a fracture risk assessment with a clinical review and FRAX or QFracture. With one non-hip, non-vertebral fracture, NG259 uses the 10% threshold for considering DXA, which she will exceed.
+> NOGG advises prompt treatment after a fragility fracture and allows treatment on the FRAX threshold where DXA is impractical. Oral alendronate or risedronate is first line if she can take it correctly and her renal function allows. Ensure adequate calcium and vitamin D.
+> She fell and needed medical treatment for the injury, which meets the NICE criteria for a comprehensive falls assessment (module 14).
+
+@quiz
+Q In NICE NG259, at what 10-year risk of major osteoporotic fracture should DXA be considered?
+- 5% or more
++ 10% or more
+- 20% or more
+- A threshold that rises with age
+= NG259 uses a single threshold of 10% or more to consider DXA.
+
+Q Under NG259, who can have DXA without a risk tool first?
+- Anyone over 75
+- Anyone taking a proton pump inhibitor
++ A person aged 30 or over with a hip fracture, a vertebral fracture or two or more fragility fractures
+- Anyone with a family history of hip fracture
+= These fracture patterns indicate high risk, so a risk score is not required before DXA.
+
+Q A woman of 74 has taken alendronate for 5 years. What does NOGG advise?
+- Stop, because 5 years is the maximum
++ Reassess, and continue because she is aged 70 or over
+- Switch to denosumab
+- Pause for 5 years
+= Reassessment is due at 5 years. Age 70 or over, a previous hip or vertebral fracture, prednisolone 7.5 mg or more daily, or a fracture on treatment are reasons to continue.
+
+Q A patient wants to stop denosumab after 4 years. What is the main concern?
+- Osteonecrosis of the jaw
++ Rapid bone loss and vertebral fractures unless follow-on treatment is given
+- Hypercalcaemia
+- No concern; it can be stopped at any time
+= Denosumab should not be stopped without a plan for follow-on treatment. NOGG advises intravenous zoledronate 6 months after the last dose.
+
+@src
+- [NICE NG259: osteoporosis, risk assessment](https://www.nice.org.uk/guidance/ng259) | Published 29 July 2026
+- [Royal Osteoporosis Society: NICE updates osteoporosis guidelines](https://theros.org.uk/news/nice-updates-osteoporosis-guidelines-what-you-need-to-know/)
+- [NOGG clinical guideline for the prevention and treatment of osteoporosis](https://www.nogg.org.uk/full-guideline) | Updated December 2024
+- [NICE NG56: multimorbidity](https://www.nice.org.uk/guidance/ng56) | Bisphosphonate review at 3 years
+- [NICE CKS: osteoporosis, prevention of fragility fractures](https://cks.nice.org.uk/topics/osteoporosis-prevention-of-fragility-fractures/) | Companion reading
+@reflect How does your practice find patients on a bisphosphonate who are due a 5-year review, or on denosumab who are overdue an injection?

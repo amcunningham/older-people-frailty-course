@@ -1,0 +1,280 @@
+@module ageing | Foundations | Understanding ageing | 15
+@lead What ageing changes, what it leaves alone, and what is known about living longer in good health.
+@obj
+- Separate expected age-related change from disease
+- Explain reduced physiological reserve and why illness presents atypically
+- Summarise the evidence on modifiable contributors to a longer, healthier life
+- Give prevention advice that fits a routine consultation
+
+## How long people now live
+UK period life expectancy at birth for 2022 to 2024 was 79.1 years for men and 83.0 years for women. A man aged 65 could expect a further 18.7 years and a woman a further 21.2 years ([ONS national life tables](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/lifeexpectancies)).
+
+The [Chief Medical Officer's 2023 report on health in an ageing society](https://www.gov.uk/government/publications/chief-medical-officers-annual-report-2023-health-in-an-ageing-society) set the aim as maximising independence and minimising the time spent in ill health. It describes two complementary routes: reduce disease so that disability and frailty are prevented, delayed or lessened; and change the environment so that people with a given level of disability stay independent for longer. It also notes that older populations in England are increasingly concentrated in rural, coastal and peripheral areas, away from large cities.
+
+## What ageing changes
+Ageing reduces physiological reserve in every organ system. Function at rest is usually preserved; the capacity to respond to stress falls. People age at different rates, so chronological age is a weak guide to one person's reserve.
+
+|System|Expected change|Consequence in practice
+|Kidney|Lower filtration rate and concentrating ability. Creatinine may stay in range because muscle mass is also lower|Dose adjustment; higher risk of acute kidney injury with dehydration, NSAIDs and renin-angiotensin drugs
+|Body composition|Less muscle and body water, proportionally more fat|Fat-soluble drugs such as diazepam act for longer; water-soluble drugs reach higher concentrations
+|Circulation|Stiffer arteries and a slower baroreflex|Isolated systolic hypertension; postural hypotension
+|Brain|Slower processing speed and word finding; vocabulary and general knowledge are kept|Losing the ability to manage daily tasks is not explained by age
+|Fluid balance|Reduced thirst and poorer temperature control|Dehydration, hyponatraemia, hypothermia
+|Immunity|Weaker response to infection and to vaccines|Infection without fever; vaccination is still worthwhile
+|Bone and muscle|Bone loss; loss of muscle mass and strength|Fragility fractures, falls
+|Senses|High-frequency hearing loss, presbyopia, cataract|Communication difficulty, isolation, falls
+
+Because reserve is narrow, a small insult such as a new medicine, constipation or a urinary infection can produce a large change in function. Illness then presents as a fall, new confusion, immobility or incontinence, with few localising symptoms.
+
+!pp Dementia, depression, incontinence, falls, unintentional weight loss and persistent pain are common in old age and are not part of normal ageing. Each needs a cause looked for.
+
+## What contributes to a longer life
+- **Inheritance.** Twin studies put the heritability of lifespan at about a quarter ([Herskind 1996](https://pubmed.ncbi.nlm.nih.gov/?term=Herskind+1996+heritability+human+longevity+twin)). A later analysis of very large family trees estimated it at under 10% once the tendency of partners to resemble each other was allowed for ([Ruby 2018](https://pubmed.ncbi.nlm.nih.gov/?term=Ruby+2018+heritability+longevity+assortative+mating)).
+- **Behaviour.** In two large US cohorts, people who at age 50 had never smoked, kept a healthy weight, were regularly active, drank moderately and ate a healthy diet lived about 14 years longer (women) and 12 years longer (men) than those with none of these ([Li 2018](https://pubmed.ncbi.nlm.nih.gov/?term=Li+2018+healthy+lifestyle+factors+life+expectancies+US+population)). The finding is observational.
+- **Activity.** UK guidance for adults aged 65 and over is some activity every day; strength, balance and flexibility work on at least 2 days a week; at least 150 minutes of moderate or 75 minutes of vigorous activity a week; and less time sitting ([NHS guidance](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/)).
+- **Dementia risk.** The 2024 Lancet Commission estimated that about 45% of dementia is linked to 14 modifiable factors: less education in early life; hearing loss, high LDL cholesterol, depression, head injury, physical inactivity, diabetes, smoking, hypertension, obesity and excess alcohol in midlife; and social isolation, air pollution and untreated vision loss in later life ([Livingston 2024](https://doi.org/10.1016/S0140-6736%2824%2901296-0)). Vision loss and LDL cholesterol were the 2024 additions.
+- **Mid-life action.** [NICE NG16](https://www.nice.org.uk/guidance/ng16) recommends stopping smoking, being more active, drinking less alcohol, a better diet and a healthy weight in mid-life to delay dementia, disability and frailty.
+- **Circumstances.** Deprivation, isolation and housing shape how long people live in good health. The CMO report asks services to concentrate effort in the areas of greatest need.
+
+## In the consultation
+- Treat a new change in function as a symptom to be explained
+- Ask what the person wants to keep doing; it gives prevention advice a purpose
+- Ask about strength and balance activity, hearing, vision, smoking and alcohol
+- Measure blood pressure lying and standing where there are falls or dizziness
+
+@case "I'm just getting old"
+Mr K is 79. Over six months he has slowed down, feels tired, has fallen twice and has lost 4 kg. He takes amlodipine, bendroflumethiazide and amitriptyline 25 mg at night for sleep. He tells you it is his age.
+? What in this history is not explained by ageing, and where would you start?
+> Decline over months, falls and weight loss are each abnormal. Medicines are the quickest thing to examine: a thiazide can cause hyponatraemia and postural hypotension, and amitriptyline is sedating and anticholinergic.
+> Measure lying and standing blood pressure, screen for low mood and cognitive change, examine for malignancy and check a full blood count, renal function and electrolytes, calcium, thyroid function, HbA1c and inflammatory markers. Unintentional weight loss needs its own assessment (module 6).
+> Two falls in a year meet the NICE threshold for a comprehensive falls assessment (module 14). A frailty assessment tells you how much reserve he has to work with (module 2).
+
+@quiz
+Q Which of these is an expected change of normal ageing?
+- Progressive difficulty managing money and medicines
++ Slower processing speed with preserved vocabulary
+- New urinary incontinence
+- Low mood lasting several months
+= Processing speed and word finding slow with age, while vocabulary and general knowledge are kept. Loss of ability to manage daily tasks, incontinence and persistent low mood all need a cause looked for.
+
+Q A slight 88-year-old woman has a serum creatinine in the reference range. What does this tell you?
+- Her kidney function is normal for prescribing purposes
++ Her filtration rate may still be reduced because her muscle mass is low
+- She is not at risk of acute kidney injury
+- Renally cleared drugs need no adjustment
+= Creatinine production falls with muscle mass, so a value in range can sit alongside a reduced filtration rate. Estimate renal function before prescribing renally cleared drugs.
+
+Q Which two risk factors did the 2024 Lancet Commission add to its list for dementia?
+- Poor sleep and a diet high in processed food
+- Air pollution and head injury
++ Untreated vision loss and high LDL cholesterol
+- Hearing loss and depression
+= The 2024 report added untreated vision loss and high LDL cholesterol, bringing the list to 14 factors linked to about 45% of cases.
+
+Q What does UK guidance advise on strength and balance activity for adults aged 65 and over?
+- Once a week is enough if the person walks daily
++ On at least 2 days a week
+- Only after a falls assessment
+- Only for people who have already fallen
+= Strength, balance and flexibility activity is advised on at least 2 days a week, alongside 150 minutes of moderate or 75 minutes of vigorous activity.
+
+@src
+- [ONS: life expectancies](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/lifeexpectancies) | National life tables, 2022 to 2024
+- [Chief Medical Officer's annual report 2023: health in an ageing society](https://www.gov.uk/government/publications/chief-medical-officers-annual-report-2023-health-in-an-ageing-society)
+- [NHS: physical activity guidelines for older adults](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/)
+- [Livingston 2024: dementia prevention, intervention and care](https://doi.org/10.1016/S0140-6736%2824%2901296-0)
+- [NICE NG16: mid-life approaches to delay or prevent dementia, disability and frailty](https://www.nice.org.uk/guidance/ng16)
+@reflect Which of your patients' recent presentations did you, or they, first put down to age?
+
+@module frailty | Foundations | Frailty: recognition and grading | 20
+@lead How to identify frailty in general practice, grade it, and decide what to do about it.
+@obj
+- Define frailty and describe the two main models
+- Use the tools NICE recommends for primary care
+- Interpret an eFI or eFI2 result correctly
+- Grade frailty with the Clinical Frailty Scale and match action to severity
+
+## What frailty is
+Frailty is a state of increased vulnerability caused by loss of reserve across several body systems. A minor stressor produces a disproportionate change in health, and recovery is slow or incomplete. About one in ten people over 65 and between a quarter and a half of those over 85 are living with frailty ([Clegg 2013](https://pubmed.ncbi.nlm.nih.gov/?term=Clegg+2013+frailty+in+elderly+people+Lancet)).
+
+Two models are in use. The **phenotype model** defines frailty by three or more of weight loss, exhaustion, weak grip, slow walking and low activity. The **cumulative deficit model** counts health deficits to give an index between 0 and 1; the electronic frailty index uses this approach. Frailty is distinct from age, disability and multimorbidity, and it can improve.
+
+## Tools for primary care
+[NICE NG56](https://www.nice.org.uk/guidance/ng56) advises considering a frailty assessment in people with multimorbidity, using one of the following in primary and community care.
+
+|Tool|Result that indicates frailty
+|Informal gait speed|Slow to answer the door or walk from the waiting room
+|Self-reported health, scale 0 to 10|6 or less
+|Formal gait speed|More than 5 seconds to walk 4 metres
+|PRISMA-7 questionnaire|3 or more
+
+NICE advises caution when the person is acutely unwell and says a physical performance tool should not be used then.
+
+## The eFI and eFI2
+The original eFI (2016) counts 36 deficits in the GP record and weights them equally. Its categories are fit (0 to 0.12), mild (above 0.12 to 0.24), moderate (above 0.24 to 0.36) and severe (above 0.36).
+
+The [eFI2](https://doi.org/10.1093/ageing/afaf077) (Best 2025) weights each item, time-limits items that can resolve, and predicts a one-year composite of a new home care package, admission for a fall or fracture, care home admission or death. In external validation its discrimination was good (C-index 0.72). Its bands are mild (0.09 to under 0.16), moderate (0.16 to under 0.24) and severe (0.24 or above). GP system suppliers in England have been replacing the eFI with the eFI2 ([Nimmons 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12117642/)).
+
+!pp An eFI or eFI2 score estimates risk in a population and depends on what has been coded. It is not a diagnosis. Confirm frailty and its severity clinically before recording it.
+
+In England, routine identification of frailty in people aged 65 and over entered the GP contract in 2017.
+
+## Grading with the Clinical Frailty Scale
+The [Clinical Frailty Scale](https://www.dal.ca/sites/gmr/our-tools/clinical-frailty-scale.html) grades frailty from 1 to 9 on the person's usual state about two weeks before any acute illness. It was validated in older adults and should not be applied to younger people with stable long-term disability.
+
+|Score|Label|Description
+|1 to 3|Very fit to managing well|Active or well-controlled conditions; independent
+|4|Very mild frailty|Symptoms limit activities; not dependent on others day to day
+|5|Mild frailty|Needs help with finances, transport, heavy housework or medicines
+|6|Moderate frailty|Needs help with all outside activities and keeping house; often with bathing
+|7|Severe frailty|Completely dependent for personal care; stable
+|8|Very severe frailty|Completely dependent and approaching the end of life
+|9|Terminally ill|Life expectancy under 6 months, whatever the level of frailty
+
+## What to do once frailty is identified
+- A holistic review using the domains of comprehensive geriatric assessment (module 3)
+- A structured medication review (module 4)
+- A falls enquiry and, where indicated, a falls assessment (module 14)
+- Strength and balance exercise, with nutritional support where intake is poor
+- Vaccination, vision and hearing checks, and support for carers
+- Advance care planning in proportion to severity (module 15)
+
+Pharmacists, nurses, physiotherapists, occupational therapists and social prescribers can each take part of this work.
+
+@case Two results from the same search
+A practice search for severe frailty on the eFI2 returns Mr B, 72, who has twelve coded long-term conditions and runs 5 km most weeks. It does not return Mrs A, 84, who has few coded problems, has not left the house since the winter and now needs her daughter to shop and manage her tablets.
+? How do you interpret each result?
+> The score reflects coding. Mr B has many recorded diagnoses and no functional limitation; on the Clinical Frailty Scale he is 2 or 3 and should not be labelled as frail. Mrs A has few codes and clear dependence for shopping and medicines, which is a score of 5 or 6.
+> A search is a starting point for a list. Clinical confirmation decides who is recorded as living with frailty, and housebound patients with thin records are the group a search is most likely to miss.
+
+@quiz
+Q In NICE NG56, which formal gait speed result indicates frailty?
+- More than 3 seconds to walk 4 metres
++ More than 5 seconds to walk 4 metres
+- More than 10 seconds to walk 10 metres
+- More than 12 seconds to walk 3 metres and back
+= NG56 uses more than 5 seconds to walk 4 metres. The 12-second threshold belongs to the Timed Up and Go test, which NG56 lists for hospital outpatient settings.
+
+Q What PRISMA-7 score indicates frailty in NG56?
+- 1 or more
+- 2 or more
++ 3 or more
+- 5 or more
+= A PRISMA-7 score of 3 or above indicates frailty.
+
+Q A patient's record shows an eFI2 result in the severe band. What should happen next?
+- Add the patient to the palliative care register
+- Record a diagnosis of severe frailty
++ Assess the patient clinically to confirm frailty and its severity
+- Repeat the score in a year
+= The eFI2 estimates population risk from coded data and is not diagnostic. A clinical assessment, for example with the Clinical Frailty Scale, confirms or refutes the result.
+
+Q Which description fits a Clinical Frailty Scale score of 6?
+- Symptoms limit activities but the person is not dependent
+- Needs help with finances and heavy housework only
++ Needs help with all outside activities and keeping house, often with bathing
+- Completely dependent for personal care
+= Score 6 is moderate frailty. Help limited to finances, transport, heavy housework or medicines is score 5; complete dependence for personal care is score 7.
+
+@src
+- [NICE NG56: multimorbidity, clinical assessment and management](https://www.nice.org.uk/guidance/ng56) | Frailty assessment, section 1.4
+- [Best 2025: development and external validation of the eFI2](https://doi.org/10.1093/ageing/afaf077)
+- [Nimmons 2025: using the eFI2 in primary care](https://pmc.ncbi.nlm.nih.gov/articles/PMC12117642/)
+- [Clinical Frailty Scale, Dalhousie University](https://www.dal.ca/sites/gmr/our-tools/clinical-frailty-scale.html)
+@reflect How does your practice confirm frailty after an electronic score, and who does it?
+
+@module cga | Foundations | Multimorbidity and comprehensive geriatric assessment | 20
+@lead The NICE approach to multimorbidity, what a comprehensive geriatric assessment contains, and how much evidence supports it.
+@obj
+- Identify who should be offered care tailored to multimorbidity
+- Follow the five steps NICE sets out
+- Describe the domains and output of a comprehensive geriatric assessment
+- State what the trial evidence shows, and where it is thin
+
+## Multimorbidity
+[NICE NG56](https://www.nice.org.uk/guidance/ng56) defines multimorbidity as two or more long-term conditions. The definition includes mental health conditions, learning disability, frailty, chronic pain, sensory impairment, and alcohol and substance misuse. NICE points out that single-condition guidance usually rests on trials in people without multimorbidity who take fewer medicines.
+
+## Who to offer a tailored approach
+Consider it when the person asks, or when any of these apply:
+- difficulty managing treatments or daily activities
+- care from several services, with more being added
+- both physical and mental long-term conditions
+- frailty or falls
+- frequent unplanned or emergency care
+- several regular medicines
+
+NICE says to use the approach for adults of any age prescribed 15 or more regular medicines, and to consider it for those on 10 to 14, or on fewer than 10 if they are at particular risk of adverse events. People can be identified opportunistically or from the record, using a validated tool such as the eFI, PEONY or QAdmissions.
+
+## The five steps
+- **Discuss the purpose.** The aim is better quality of life through less treatment burden, fewer adverse events and less unplanned care, with better coordination.
+- **Establish disease and treatment burden.** Treatment burden includes the number of appointments, the number and frequency of medicines, harms from medicines, non-drug treatments and the effect of all this on mental health.
+- **Establish goals, values and priorities,** including how the person wants family or carers involved.
+- **Review medicines and other treatments.** Ask whether symptom treatments are helping. Treatments given for prognosis offer less in limited life expectancy or frailty. NICE suggests a screening tool such as STOPP/START in older people.
+- **Agree an individualised management plan** that records what will start, stop or change, who coordinates care and when it will be reviewed. Share it with the person and, with permission, with others involved.
+
+!pp For people who have taken a bisphosphonate for at least 3 years, NG56 advises a discussion about stopping, on the basis that evidence for further benefit from another 3 years is inconsistent. Osteoporosis guidance sets out who should continue (module 9).
+
+## Comprehensive geriatric assessment
+NICE describes it as an interdisciplinary diagnostic process that establishes the medical, psychological and functional capability of an older person living with frailty, in order to produce a coordinated plan for treatment and long-term support.
+
+|Domain|What is assessed
+|Medical|Diagnoses, medicines, nutrition, continence, vision, hearing, pain
+|Mental health|Cognition, mood, delirium
+|Function|Mobility, falls, personal and domestic activities
+|Social|Family and carers, isolation, finances, safeguarding
+|Environment|Housing, equipment, access to transport and services
+|Future care|Priorities, advance care planning
+
+The output is a problem list and a plan with named owners and a review date. The assessment alone changes nothing; the benefit comes from acting on it.
+
+## The evidence
+For older adults admitted to hospital, a review of 29 trials with 13,766 participants found that those given comprehensive geriatric assessment were more likely to be alive and in their own home at 3 to 12 months (risk ratio 1.06, 95% CI 1.01 to 1.10) and less likely to be admitted to a nursing home (risk ratio 0.80, 0.72 to 0.89). There was no difference in mortality or dependence ([Ellis 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC6484374/)).
+
+Evidence in the community is weaker. The NG56 committee judged that holistic assessment in the community may help older people, that the evidence was of low quality, and that it could not support a strong recommendation; it made a research recommendation.
+
+## A proportionate version for general practice
+- Start with what matters to the person and what they find hardest
+- Divide the domains across the team: pharmacist, nurse, therapist, social prescriber, GP
+- See housebound people and care home residents where they live
+- Write one plan, name who coordinates it, and set a date to review it
+
+@case Thirteen medicines, four clinics
+Mrs D is 84 and lives alone. She takes 13 regular medicines, attends four hospital clinics and has had three unplanned admissions this year. Her daughter does the shopping, sorts the tablets and tells you she cannot keep this up.
+? How would you structure a review using NG56?
+> She meets several criteria for a tailored approach: frequent unplanned care, several services, many medicines and probable frailty. Begin by agreeing the purpose with her and her daughter.
+> Establish treatment burden in concrete terms: appointments per month, doses per day, which medicines cause trouble. Ask what she most wants to protect. Review each medicine against that, considering both starting and stopping.
+> Agree a written plan: which clinics can be combined or stopped, who coordinates, what support her daughter needs (including a carer's assessment), and when you will meet again.
+
+@quiz
+Q Under NG56, at what number of regular medicines should a tailored multimorbidity approach be used for an adult of any age?
+- 5 or more
+- 10 or more
++ 15 or more
+- 20 or more
+= NICE says to use the approach at 15 or more regular medicines and to consider it at 10 to 14, or below 10 where the person is at particular risk of adverse events.
+
+Q What did the review by Ellis and colleagues (2017) find for comprehensive geriatric assessment in hospital?
+- Lower mortality at 12 months
++ Greater likelihood of being alive and at home, with no difference in mortality
+- Lower dependence at 12 months
+- No effect on admission to a nursing home
+= Patients were more likely to be alive and in their own home and less likely to enter a nursing home. Mortality and dependence did not differ.
+
+Q Which of these is part of treatment burden as NICE describes it?
+- The number of long-term conditions
++ The number of appointments the person has to attend
+- The person's frailty score
+- The person's life expectancy
+= Treatment burden covers appointments, the number and frequency of medicines, harms from medicines, non-drug treatments and the effects on mental health.
+
+Q How did the NG56 committee view the evidence for holistic assessment in the community?
+- High quality, supporting a strong recommendation
+- It showed harm
++ Low quality, not enough for a strong recommendation
+- There were no trials
+= The committee thought it may benefit older people, judged the evidence to be of low quality, and made a research recommendation.
+
+@src
+- [NICE NG56: multimorbidity, clinical assessment and management](https://www.nice.org.uk/guidance/ng56)
+- [Ellis 2017: comprehensive geriatric assessment for older adults admitted to hospital](https://pmc.ncbi.nlm.nih.gov/articles/PMC6484374/)
+@reflect Pick one patient on 15 or more medicines. What would a plan written around their priorities contain?

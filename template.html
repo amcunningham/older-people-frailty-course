@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Older People and Frailty Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,700;1,400&family=Literata:opsz,wght@7..72,500;7..72,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Plan: cool paper, petrol accent, amber for practice points. Literata headings over
+     IBM Plex Sans body. One 42rem reading column, phone first. */
+  --paper:#f3f6f5;--surface:#ffffff;--ink:#14262b;--muted:#51656a;--line:#d3dcda;
+  --accent:#0e5c62;--accent-soft:#deeeed;--amber:#8a4f00;--amber-soft:#faf0db;
+  --good:#1b6a39;--good-soft:#e2f2e7;--bad:#9d2b2b;--bad-soft:#f8e5e3;
+  --display:"Literata",Georgia,"Times New Roman",serif;
+  --body:"IBM Plex Sans","Segoe UI",Verdana,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --paper:#0f1719;--surface:#172326;--ink:#e6eeec;--muted:#9db0b0;--line:#2b3b3e;
+  --accent:#6fc7c2;--accent-soft:#16373a;--amber:#e9b863;--amber-soft:#332a10;
+  --good:#82d49c;--good-soft:#143020;--bad:#f09c94;--bad-soft:#3b1d1b}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --paper:#0f1719;--surface:#172326;--ink:#e6eeec;--muted:#9db0b0;--line:#2b3b3e;
+  --accent:#6fc7c2;--accent-soft:#16373a;--amber:#e9b863;--amber-soft:#332a10;
+  --good:#82d49c;--good-soft:#143020;--bad:#f09c94;--bad-soft:#3b1d1b}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.6 var(--body)}
+a{color:var(--accent);text-underline-offset:.15em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:.25rem}
+.wrap{max-width:42rem;margin:0 auto;padding:0 1rem}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.25;margin:0}
+p{margin:0}
+ul{margin:0;padding-left:1.2rem;display:grid;gap:.4rem}
+.js .view{display:none}.js .view.on{display:block}
+
+/* bar */
+.bar{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.25rem}
+.bar a{font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--ink);text-decoration:none}
+.bar .count{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* home */
+.home{padding:1.75rem 1rem 3rem;display:grid;gap:1.5rem}
+.home h1{font-size:2rem}
+.home .sub{color:var(--muted);max-width:36rem}
+.prog{display:grid;gap:.5rem}
+.prog p{font-size:.9rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.pbar{height:.5rem;background:var(--line);border-radius:1rem;overflow:hidden}
+.pbar span{display:block;height:100%;width:0;background:var(--accent);border-radius:1rem;transition:width .3s}
+.part{display:grid;gap:.6rem}
+.part h2{font-size:.8rem;font-family:var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.row{display:grid;grid-template-columns:2rem 1fr auto;gap:.75rem;align-items:center;padding:.85rem 1rem;background:var(--surface);border:1px solid var(--line);border-radius:.6rem;text-decoration:none;color:inherit}
+.row:hover{border-color:var(--accent)}
+.row .num{font-family:var(--display);font-weight:700;font-size:1.15rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.row .t{font-weight:700;line-height:1.3}
+.row .m{display:block;font-weight:400;font-size:.85rem;color:var(--muted)}
+.chip{font-size:.78rem;line-height:1.5;border-radius:1rem;padding:.1rem .6rem;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.chip.done{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.chip.going{background:var(--amber-soft);border-color:var(--amber);color:var(--amber)}
+.chip:empty{display:none}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:.6rem;padding:1rem;display:grid;gap:.75rem}
+.panel h2{font-size:1.15rem}
+.panel p{font-size:.95rem;color:var(--muted)}
+.btn{font:inherit;font-weight:700;color:var(--surface);background:var(--accent);border:1px solid var(--accent);border-radius:.5rem;padding:.6rem 1rem;cursor:pointer;justify-self:start}
+.btn.ghost{background:transparent;color:var(--accent)}
+textarea{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem;width:100%;min-height:6rem;resize:vertical}
+.note{font-size:.85rem;color:var(--muted)}
+
+/* module */
+.module{padding:1.5rem 0 3rem}
+.module>.wrap{display:grid;gap:1.1rem}
+.eyebrow{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.module h2{font-size:1.75rem}
+.lead{font-size:1.15rem;color:var(--muted)}
+.meta{font-size:.85rem;color:var(--muted)}
+.module h3{font-size:1.25rem;margin-top:.9rem}
+.obj{background:var(--accent-soft);border-radius:.6rem;padding:1rem;display:grid;gap:.6rem}
+.obj h3{margin:0;font-size:1rem;font-family:var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
+.co{border-left:4px solid var(--amber);background:var(--amber-soft);padding:.75rem 1rem;border-radius:0 .5rem .5rem 0}
+.co b.k{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin-bottom:.15rem}
+.co.new{border-color:var(--accent);background:var(--accent-soft)}.co.new b.k{color:var(--accent)}
+.co.warn{border-color:var(--bad);background:var(--bad-soft)}.co.warn b.k{color:var(--bad)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem;line-height:1.45}
+th,td{border-bottom:1px solid var(--line);padding:.5rem .6rem .5rem 0;text-align:left;vertical-align:top}
+th{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+td:first-child{font-weight:700}
+@media (max-width:560px){
+  table.stack thead{display:none}
+  table.stack tr{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  table.stack td{display:block;border:0;padding:.15rem 0}
+  table.stack td:not(:first-child)::before{content:attr(data-l);display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:.3rem}
+}
+.case,.q{background:var(--surface);border:1px solid var(--line);border-radius:.6rem;padding:1rem;display:grid;gap:.75rem}
+.case h3,.quiz>h3,.src h3,.reflect h3{margin-top:0}
+.case .ask{font-weight:700}
+details summary{cursor:pointer;font-weight:700;color:var(--accent)}
+details[open] summary{margin-bottom:.6rem}
+details .d{display:grid;gap:.6rem}
+.quiz,.src,.reflect{display:grid;gap:.9rem;margin-top:.9rem}
+.q .qt{font-weight:700}
+.opts{counter-reset:o;display:grid;gap:.5rem}
+.opt{display:grid;grid-template-columns:1.4rem 1fr;gap:.5rem;width:100%;text-align:left;font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:.5rem;padding:.65rem .75rem;cursor:pointer}
+.opt::before{content:counter(o,upper-alpha);counter-increment:o;font-weight:700;color:var(--accent)}
+.opt:disabled{cursor:default;color:inherit}
+.opt.right{background:var(--good-soft);border-color:var(--good)}
+.opt.wrong{background:var(--bad-soft);border-color:var(--bad)}
+.opt.dim{opacity:.6}
+.opt .tag{display:block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.opt.right .tag{color:var(--good)}.opt.wrong .tag{color:var(--bad)}
+.exp{border-top:1px solid var(--line);padding-top:.75rem;font-size:.97rem}
+.exp b{display:block}
+.score{font-weight:700;font-variant-numeric:tabular-nums}
+.src ul{font-size:.95rem}
+.src .n{color:var(--muted)}
+.done-row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-top:.5rem}
+.pn{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding-top:1rem;margin-top:.5rem;font-weight:700}
+.pn span{flex:1}.pn span:nth-child(2){text-align:center}.pn span:last-child{text-align:right}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a href="#modules">Older people and frailty</a><span class="count" id="count"></span></div></header>
+<main>
+<section class="view on" id="modules"><div class="wrap home">
+<div><h1>Older people and frailty</h1></div>
+<p class="sub">A {{NMODS}}-module course for general practice, written from NICE guidelines and other UK sources. About {{HOURS}} of study, with a case and self-test questions in each module.</p>
+<div class="prog"><div class="pbar" role="progressbar" aria-label="Modules complete" aria-valuemin="0" aria-valuemax="{{NMODS}}" aria-valuenow="0" id="pbar"><span></span></div><p id="ptext">0 of {{NMODS}} modules complete</p></div>
+{{HOME}}
+<div class="panel"><h2>Your CPD record</h2>
+<p>Lists the modules you have completed, your self-test scores, the time for each and your reflections, as text for your appraisal portfolio.</p>
+<button class="btn" id="copy" type="button">Copy CPD record</button>
+<p class="note" id="copymsg" aria-live="polite"></p>
+<textarea id="record" aria-label="CPD record text" hidden readonly></textarea></div>
+<div class="panel"><h2>About this course</h2>
+<p>Written by Claude, an AI model, on 5 December 2026 for a GP's own CPD. It has not been peer reviewed. Each module was written from the guidance linked in its source list, checked on that date. NICE CKS pages are listed as companion reading; they could not be opened when the course was written, so the content rests on the NICE guidelines themselves.</p>
+<p>Known limits: the myelodysplasia section is the least well sourced, because the British Society for Haematology guideline could not be opened. The osteoporosis module uses NICE's published extracts of NG259 and the Royal Osteoporosis Society summary, and omits the full wording on who to assess and the treatment criteria. A few items were written from memory because the source page was blocked: 4AT scoring, the Clinical Frailty Scale descriptions, the 2024 Lancet Commission figures, the antihypertensive withdrawal trial and the capacity case law. Whether the Liberty Protection Safeguards consultation has opened was not confirmed.</p>
+<p>Law and guidance differ between the four UK nations in places; where they do, the module says so. Read the linked guidance before changing practice. The source files are in the <a href="https://github.com/amcunningham/older-people-frailty-course" rel="noopener">GitHub repository</a>.</p>
+<p id="savemsg">Progress and notes are saved in this browser.</p></div>
+</div></section>
+{{MODULES}}
+</main>
+<script>
+(function(){
+var KEY='opf-course-v1',TOTAL={{NMODS}};
+var mods=[].slice.call(document.querySelectorAll('.module')).map(function(m){return{id:m.dataset.id,el:m,mins:+m.dataset.mins,title:m.dataset.title}});
+var state={done:{},quiz:{},notes:{},updated:0};
+function loadLocal(){try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&typeof s==='object'){adopt(s)}}catch(e){}}
+function adopt(s){state={done:s.done||{},quiz:s.quiz||{},notes:s.notes||{},updated:s.updated||0}}
+function saveLocal(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+function touch(){state.updated=Date.now();saveLocal();queueRemote();paintProgress()}
+function fmtDate(t){return new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}
+function fmtMins(n){var h=Math.floor(n/60),m=n%60;return(h?h+' h ':'')+m+' min'}
+
+/* routing: one view at a time, chosen by the hash */
+function route(){
+  var h=(location.hash||'').slice(1),t=h?document.getElementById(h):null;
+  if(!t||!t.classList.contains('view'))t=document.getElementById('modules');
+  [].forEach.call(document.querySelectorAll('.view'),function(v){v.classList.toggle('on',v===t)});
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+
+/* self-test */
+function qInfo(q){return{id:q.closest('.module').dataset.id,n:q.dataset.n,c:+q.dataset.c}}
+function paintQ(q){
+  var i=qInfo(q),a=(state.quiz[i.id]||{})[i.n],opts=q.querySelectorAll('.opt'),exp=q.querySelector('.exp'),v=q.querySelector('.verdict');
+  [].forEach.call(opts,function(o,k){
+    var tag=o.querySelector('.tag');
+    if(a==null){o.disabled=false;o.className='opt';tag.textContent='';return}
+    o.disabled=true;
+    o.className='opt'+(k===i.c?' right':'')+(k===a&&a!==i.c?' wrong':'')+(k!==i.c&&k!==a?' dim':'');
+    tag.textContent=k===i.c?'Correct answer':(k===a?'Your answer':'');
+  });
+  exp.hidden=(a==null);
+  v.textContent=a==null?'':(a===i.c?'Correct.':'Incorrect.');
+}
+function scoreOf(id){
+  var m=document.getElementById('m-'+id),qs=m.querySelectorAll('.q'),ans=state.quiz[id]||{},done=0,right=0;
+  [].forEach.call(qs,function(q){var a=ans[q.dataset.n];if(a!=null){done++;if(a===+q.dataset.c)right++}});
+  return{total:qs.length,done:done,right:right};
+}
+function paintModule(m){
+  [].forEach.call(m.el.querySelectorAll('.q'),paintQ);
+  var s=scoreOf(m.id),sc=m.el.querySelector('.score');
+  sc.textContent=s.done?(s.done<s.total?s.done+' of '+s.total+' answered; '+s.right+' correct':'Score: '+s.right+' of '+s.total):'';
+  m.el.querySelector('.reset').hidden=!s.done;
+  var d=state.done[m.id],b=m.el.querySelector('.done'),dm=m.el.querySelector('.donemsg');
+  b.textContent=d?'Mark as not complete':'Mark module complete';
+  b.className='btn done'+(d?' ghost':'');
+  dm.textContent=d?'Completed on '+fmtDate(d):'';
+  var ta=m.el.querySelector('textarea');
+  if(document.activeElement!==ta)ta.value=state.notes[m.id]||'';
+}
+function paintProgress(){
+  var n=0;
+  mods.forEach(function(m){
+    var d=state.done[m.id],s=scoreOf(m.id),chip=document.getElementById('chip-'+m.id),going=!d&&(s.done||state.notes[m.id]);
+    if(d)n++;
+    chip.className='chip'+(d?' done':(going?' going':''));
+    chip.textContent=d?('Done'+(s.done===s.total?' · '+s.right+'/'+s.total:'')):(going?'In progress':'');
+  });
+  document.getElementById('count').textContent=n+' of '+TOTAL+' complete';
+  document.getElementById('ptext').textContent=n+' of '+TOTAL+' modules complete';
+  var pb=document.getElementById('pbar');pb.setAttribute('aria-valuenow',n);pb.firstElementChild.style.width=(100*n/TOTAL)+'%';
+}
+function paintAll(){mods.forEach(paintModule);paintProgress()}
+
+mods.forEach(function(m){
+  [].forEach.call(m.el.querySelectorAll('.q'),function(q){
+    [].forEach.call(q.querySelectorAll('.opt'),function(o,k){o.addEventListener('click',function(){
+      var i=qInfo(q);state.quiz[i.id]=state.quiz[i.id]||{};
+      if(state.quiz[i.id][i.n]!=null)return;
+      state.quiz[i.id][i.n]=k;touch();paintModule(m);
+    })});
+  });
+  m.el.querySelector('.reset').addEventListener('click',function(){delete state.quiz[m.id];touch();paintModule(m)});
+  m.el.querySelector('.done').addEventListener('click',function(){
+    if(state.done[m.id])delete state.done[m.id];else state.done[m.id]=Date.now();
+    touch();paintModule(m);
+  });
+  var ta=m.el.querySelector('textarea'),timer;
+  ta.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(function(){
+    if(ta.value.trim())state.notes[m.id]=ta.value;else delete state.notes[m.id];touch();
+  },600)});
+});
+
+/* CPD record */
+function record(){
+  var lines=['Older people and frailty course: CPD record','Generated '+fmtDate(Date.now()),''],n=0,mins=0,body=[];
+  mods.forEach(function(m,k){
+    var d=state.done[m.id],s=scoreOf(m.id),note=state.notes[m.id];
+    if(!d&&!note)return;
+    if(d){n++;mins+=m.mins}
+    body.push((k+1)+'. '+m.title);
+    body.push('   '+(d?'Completed '+fmtDate(d)+'; '+m.mins+' minutes':'Not yet marked complete')+(s.done?'; self-test '+s.right+' of '+s.total:''));
+    if(note)body.push('   Reflection: '+note.replace(/\s*\n\s*/g,' '));
+    body.push('');
+  });
+  lines.push('Modules completed: '+n+' of '+TOTAL+' ('+fmtMins(mins)+')','');
+  if(!body.length)body.push('No modules completed yet.');
+  return lines.concat(body).join('\n').trim()+'\n';
+}
+document.getElementById('copy').addEventListener('click',function(){
+  var t=record(),out=document.getElementById('record'),msg=document.getElementById('copymsg');
+  out.value=t;out.hidden=false;
+  var fail=function(){msg.textContent='Copying was blocked here. Select the text below and copy it.';out.focus();out.select()};
+  try{navigator.clipboard.writeText(t).then(function(){msg.textContent='Copied. Paste it into your appraisal portfolio.'},fail)}catch(e){fail()}
+});
+
+/* optional account sync, so progress follows the person between devices */
+var remote=null,writing=false,dirty=false,qt;
+function unwrap(s){if(!s)return null;if(typeof s.data==='function')s=s.data();else if(s.data&&typeof s.data==='object')s=s.data;return s||null}
+function pushRemote(){
+  if(!remote)return;if(writing){dirty=true;return}
+  writing=true;dirty=false;
+  Promise.resolve().then(function(){return remote.set({json:JSON.stringify(state),updated:state.updated})})
+    .catch(function(){}).then(function(){writing=false;if(dirty)pushRemote()});
+}
+function queueRemote(){if(!remote)return;clearTimeout(qt);qt=setTimeout(pushRemote,2000)}
+function initSync(){
+  if(!window.claude||typeof window.claude.use!=='function')return;
+  Promise.all([window.claude.use('db'),window.claude.use('user')]).then(function(r){
+    var db=r[0],user=r[1];if(!db||!user)return;
+    return Promise.resolve(user.id()).then(function(id){
+      if(!id)return;
+      var ref=db.collection('data/users/'+id).doc('older-people-course');
+      return Promise.resolve(ref.get()).then(function(snap){
+        remote=ref;
+        var d=unwrap(snap),s=null;
+        try{if(d&&d.json)s=JSON.parse(d.json)}catch(e){}
+        if(s&&(s.updated||0)>(state.updated||0)){adopt(s);saveLocal();paintAll()}
+        else if(state.updated)pushRemote();
+        document.getElementById('savemsg').textContent='Progress and notes are saved to your Claude account and in this browser, so they follow you between devices. Nobody else can see them.';
+      });
+    });
+  }).catch(function(){remote=null});
+}
+
+loadLocal();route();paintAll();initSync();
+})();
+</script>
+</body>
+</html>

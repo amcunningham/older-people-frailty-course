@@ -1,0 +1,307 @@
+@module polypharmacy | Foundations | Polypharmacy, medication review and deprescribing | 25
+@lead How to run a structured medication review in an older person, which tools help, and how to stop medicines safely.
+@obj
+- Identify who should be prioritised for a structured medication review
+- Use a stepwise review method and know the limits of screening tools
+- Plan the withdrawal of a medicine, including those that need tapering
+- Apply sick day advice from NICE
+
+## The size of the problem
+The [national overprescribing review](https://www.gov.uk/government/publications/national-overprescribing-review-report) (2021) estimated that at least 10% of prescription items in primary care in England need not have been issued. In older people living with frailty the harms are adverse drug reactions, falls, delirium and admission.
+
+A prescribing cascade is a common route to problematic polypharmacy: amlodipine causes ankle swelling, which is treated with furosemide; a cholinesterase inhibitor causes urinary urgency, which is treated with an anticholinergic.
+
+## Structured medication review
+[NICE NG5](https://www.nice.org.uk/guidance/ng5) describes a structured medication review as a critical examination of a person's medicines, done with them, to agree treatment, improve the effect of the medicines, reduce medicine-related problems and reduce waste.
+
+Prioritise people on 10 or more regular medicines, people living with frailty, care home residents, people who have fallen, and those on higher-risk medicines.
+
+The Scottish guide [Appropriate Prescribing 2026 to 2029](https://www.therapeutics.scot.nhs.uk/polypharmacy/) uses a seven-step review. The steps cover:
+- what matters to the person
+- which medicines are essential
+- which are unnecessary
+- whether each treatment is achieving its aim
+- safety: adverse effects now and risk of them later
+- cost-effectiveness and environmental impact
+- whether the person is willing and able to take the medicines as intended
+
+## Tools and their limits
+**STOPP/START version 3** ([O'Mahony 2023](https://link.springer.com/article/10.1007/s41999-023-00777-y)) contains 190 criteria: 133 for medicines to stop and 57 for medicines to start. Version 2 had 114. The criteria come from the consensus of 11 geriatricians in 8 European countries. In the two large trials of version 2, few recommendations were acted on (about 15% in one), and the authors state that benefit to patients still needs to be shown. The criteria work as prompts within a review.
+
+**Anticholinergic burden.** [NICE NG97](https://www.nice.org.uk/guidance/ng97) advises considering how to minimise medicines with anticholinergic effects in people with suspected or diagnosed dementia. It notes there is not enough evidence to prefer one burden scale over another.
+
+## Deprescribing in practice
+- Agree the aim with the person and change one medicine at a time
+- Taper medicines that cause withdrawal
+- Set a date to review, say what to look for, and be ready to restart
+
+[NICE NG215](https://www.nice.org.uk/guidance/ng215) covers withdrawal of opioids, benzodiazepines, Z-drugs, gabapentinoids and antidepressants. For antidepressants, [NICE NG222](https://www.nice.org.uk/guidance/ng222) advises reducing in stages, with smaller steps as the dose falls, over weeks or months.
+
+|Medicine|Reason to review in frailty|Approach
+|Antihypertensives|Postural hypotension and falls. NICE asks for clinical judgement on targets in frailty|Reduce one at a time; recheck lying and standing pressure
+|Anticholinergics such as amitriptyline and oxybutynin|Confusion, falls, constipation, urinary retention|Stop or switch; taper antidepressants
+|Hypnotics and anxiolytics|Falls, daytime sedation, cognition|Gradual taper
+|Proton pump inhibitors|Often no continuing indication; linked to hyponatraemia and low magnesium|Step down or stop where the indication has passed
+|Sulfonylureas and insulin|Hypoglycaemia. [NICE NG28](https://www.nice.org.uk/guidance/ng28) allows relaxed HbA1c targets in older or frailer people|Reduce dose or simplify the regimen
+|Antipsychotics in dementia|Stroke, sedation, falls|NICE NG97: reassess at least every 6 weeks and stop without clear benefit
+|Statins late in life|Benefit depends on life expectancy|Shared decision (module 10)
+
+A trial supports cautious reduction of antihypertensives. In 569 people aged 80 or over with systolic pressure below 150 mmHg on two or more drugs, removing one drug was non-inferior to usual care for keeping systolic pressure below 150 at 12 weeks (86% against 88%); mean systolic pressure was 3.4 mmHg higher and two thirds stayed off the drug ([Sheppard 2020](https://pubmed.ncbi.nlm.nih.gov/?term=Sheppard+2020+OPTIMISE+antihypertensive+medication+reduction)).
+
+!pp Deprescribing does not always mean stopping. A woman of 86 who falls and has taken alendronate for 7 years is in the group that osteoporosis guidance says should continue treatment.
+
+## Acute illness
+[NICE NG148](https://www.nice.org.uk/guidance/ng148) advises considering a temporary stop of ACE inhibitors and angiotensin receptor blockers in people with diarrhoea, vomiting or sepsis until they have stabilised. It also advises telling people at risk about dehydrating illness and about over-the-counter NSAIDs. Record a restart date; medicines paused in illness are often never restarted.
+
+@case A review after two falls
+Mrs H is 86, has a Clinical Frailty Scale score of 6 and has fallen twice. Her blood pressure is 118/62 sitting and 96/54 after standing. She takes ramipril, amlodipine, bendroflumethiazide, amitriptyline 25 mg at night, zopiclone, omeprazole, simvastatin, weekly alendronate (for 7 years), paracetamol and senna.
+? What would you change, and in what order?
+> Ask first what she wants from the review. With a 22 mmHg postural drop and falls, blood pressure treatment is the priority. Stop the thiazide, which also risks hyponatraemia; check sodium and recheck lying and standing pressure in two to four weeks before deciding on a second change.
+> Amitriptyline and zopiclone both add to falls risk. Taper one at a time, with sleep advice.
+> Ask why she takes omeprazole and step down if the indication has passed. Statin treatment is a shared decision. Alendronate should continue: she is over 70 and falling, and guidance supports treatment beyond 5 years in that group.
+
+@quiz
+Q Which statement about STOPP/START version 3 is correct?
+- It has fewer criteria than version 2
+- Trials have shown it reduces mortality
++ It has 190 consensus-based criteria and benefit to patients is not yet shown
+- It applies only to hospital inpatients
+= Version 3 has 133 STOPP and 57 START criteria agreed by an expert panel. Its authors say outcome benefit still needs testing.
+
+Q In the trial by Sheppard and colleagues (2020), what happened when one antihypertensive was withdrawn in people aged 80 or over?
+- Stroke and myocardial infarction increased
++ Control of systolic pressure below 150 mmHg at 12 weeks was non-inferior to usual care
+- Blood pressure rose by more than 10 mmHg on average
+- Almost all participants had to restart the drug
+= Blood pressure control was non-inferior at 12 weeks, mean systolic pressure was 3.4 mmHg higher, and about two thirds remained off the drug. The trial was short and did not measure clinical events.
+
+Q A man of 82 on ramipril has had vomiting and diarrhoea for two days. What does NICE NG148 advise considering?
+- Doubling his fluid tablets
+- Continuing ramipril to protect the kidneys
++ Temporarily stopping ramipril until he has stabilised
+- Stopping ramipril permanently
+= NICE advises considering a temporary stop of ACE inhibitors and angiotensin receptor blockers during diarrhoea, vomiting or sepsis. Plan the restart.
+
+Q What does NICE NG97 say about scales that measure anticholinergic burden?
+- The Anticholinergic Cognitive Burden scale must be used
++ There is not enough evidence to prefer one scale over another
+- They should not be used
+- They are validated only in hospital
+= NICE advises minimising anticholinergic medicines and does not recommend a particular scale.
+
+Q How does NICE NG222 advise stopping an antidepressant?
+- Stop abruptly and review in a month
+- Halve the dose once, then stop
++ Reduce in stages, with smaller steps at lower doses, over weeks or months
+- Switch to fluoxetine in every case
+= Staged reduction with proportionately smaller steps as the dose falls. If withdrawal symptoms are severe, NICE advises considering a return to the previous dose and a slower taper.
+
+@src
+- [NICE NG5: medicines optimisation](https://www.nice.org.uk/guidance/ng5)
+- [NICE NG56: multimorbidity](https://www.nice.org.uk/guidance/ng56) | Reviewing medicines, section 1.6
+- [NICE NG215: medicines associated with dependence or withdrawal symptoms](https://www.nice.org.uk/guidance/ng215)
+- [O'Mahony 2023: STOPP/START version 3](https://link.springer.com/article/10.1007/s41999-023-00777-y)
+- [Scottish Government and NHS Scotland: Appropriate Prescribing 2026 to 2029](https://www.therapeutics.scot.nhs.uk/polypharmacy/)
+- [National overprescribing review, 2021](https://www.gov.uk/government/publications/national-overprescribing-review-report)
+@reflect Which medicine do you most often continue without a clear current indication, and what would it take to review it?
+
+@module delirium | Frailty syndromes | Delirium | 20
+@lead Recognising delirium outside hospital, using the 4AT, finding causes and managing distress.
+@obj
+- Recognise delirium, including the hypoactive form
+- Use and score the 4AT
+- Look systematically for causes
+- Manage delirium in line with NICE, including the limited place of medication
+
+## Recognition
+Delirium is an acute, fluctuating disturbance of attention and awareness. [NICE CG103](https://www.nice.org.uk/guidance/cg103) names four risk factors: age 65 or over, cognitive impairment or dementia, a current hip fracture, and severe illness.
+
+Look for change over hours or days in:
+- cognition: poor concentration, slow responses, confusion
+- perception: visual or auditory hallucinations
+- physical function: reduced mobility or movement, restlessness, agitation, changes in appetite or sleep
+- social behaviour: withdrawal, or altered communication, mood or attitude
+
+!warn Hypoactive delirium is often missed. NICE lists withdrawal, slow responses, reduced mobility and movement, worse concentration and reduced appetite. A resident described as "quiet" or "not herself" needs assessment.
+
+The history from someone who knows the person establishes that this is a change.
+
+## Assessment with the 4AT
+Since 2023 NICE has recommended the [4AT](https://www.the4at.com/) when indicators of delirium are present. It takes about two minutes and needs no special training. A healthcare professional with relevant expertise makes the final diagnosis.
+
+|Item|Scoring
+|Alertness|Normal 0; clearly abnormal 4
+|AMT4: age, date of birth, place, year|No mistakes 0; one mistake 1; two or more, or untestable, 2
+|Attention: months of the year backwards|Seven or more correct 0; fewer, or refuses, 1; untestable 2
+|Acute change or fluctuating course|No 0; yes 4
+
+A total of 4 or more suggests delirium, with or without cognitive impairment. A score of 1 to 3 suggests cognitive impairment. A score of 0 makes both unlikely.
+
+!pp Where it is hard to tell delirium from dementia, or delirium is superimposed on dementia, NICE says to manage the delirium first.
+
+## Finding causes
+There is usually more than one. The mnemonic PINCH ME covers the common ones: pain, infection, nutrition, constipation, hydration, medication, environment.
+
+- **Medicines:** anything started, stopped or increased; opioids, anticholinergics and benzodiazepines; alcohol or benzodiazepine withdrawal
+- **Infection:** chest, urine, skin. UKHSA advises against using urine dipsticks to diagnose urinary infection in people over 65, in whom bacteriuria without infection is common ([UKHSA](https://www.gov.uk/government/publications/urinary-tract-infection-diagnosis))
+- **Retention and constipation:** examine the abdomen
+- **Dehydration and metabolic causes:** acute kidney injury, sodium, calcium, glucose
+- **Hypoxia and cardiac events**
+- **Pain, poor sleep, missing glasses or hearing aids, a change of room or carer**
+
+Record observations and glucose. Blood tests usually include a full blood count, renal function and electrolytes, calcium and C-reactive protein.
+
+## Management
+Treat every cause found. The supportive measures NICE sets out for prevention apply equally to treatment: orientation and familiar faces, fluids and bowel care, mobilising, pain control, medication review, glasses and hearing aids, food and normal sleep.
+
+Whether the person can stay at home or in the care home depends on the severity of the cause, whether they can eat and drink, the supervision available and safety. Capacity often fluctuates in delirium; decisions that cannot wait are made in the person's best interests (module 12).
+
+For distress, or risk to the person or others, NICE advises verbal and non-verbal de-escalation first. Where that fails or is unsuitable, consider short-term haloperidol, usually for a week or less, starting at the lowest appropriate dose and titrating with care. Antipsychotics are riskier in Parkinson's disease and dementia with Lewy bodies, where NICE advises caution or avoidance.
+
+## Afterwards
+- If delirium does not resolve, look again for causes and assess for possible dementia
+- Tell the person and family that delirium is common and usually temporary, and ask them to report any recurrence
+- Treat an episode as a marker of vulnerability: review medicines, assess frailty and revisit care planning
+
+@case "She's just quiet today"
+On your care home round, staff mention that Mrs O, 89, who has moderate dementia, has been sleepy for two days and is leaving her meals. Codeine was started a week ago for knee pain. Her daughter says she is usually chatty.
+? What do you do?
+> A change over days in alertness, appetite and engagement, confirmed by her daughter, is delirium until shown otherwise; the hypoactive form fits. Score the 4AT: abnormal alertness or an acute change each score 4.
+> Look for causes together: codeine and the constipation it brings, urinary retention, dehydration, chest infection, pain. Examine her, record observations and glucose, and take bloods.
+> If she can drink and the cause is treatable in the home, agree a plan with staff: stop codeine and substitute, treat constipation, push fluids, glasses and hearing aids on, a familiar carer. Say when you will review and what should trigger an earlier call. Speak to her daughter.
+
+@quiz
+Q A patient scores 5 on the 4AT. How is this interpreted?
+- Delirium is unlikely
+- Cognitive impairment without delirium
++ Possible delirium, with or without cognitive impairment
+- Definite dementia
+= A score of 4 or more suggests delirium. A score of 1 to 3 suggests cognitive impairment, and 0 makes both unlikely.
+
+Q You cannot tell whether a resident's new confusion is delirium or progression of dementia. What does NICE advise?
+- Refer to the memory clinic first
++ Manage the delirium first
+- Start a cholinesterase inhibitor
+- Wait a month and reassess
+= Where it is difficult to distinguish delirium, dementia, or delirium superimposed on dementia, NICE says to manage the delirium first.
+
+Q Which of these is one of the four delirium risk factors named by NICE?
+- Female sex
+- Living alone
++ Current hip fracture
+- Hypertension
+= The four are age 65 or over, cognitive impairment or dementia, current hip fracture and severe illness.
+
+Q De-escalation has failed in a distressed man with delirium who is at risk of harming himself. What does NICE advise considering?
+- Lorazepam for two weeks
+- Quetiapine long term
++ Short-term haloperidol, usually for a week or less, at the lowest appropriate dose
+- Haloperidol even if he has Parkinson's disease
+= NICE advises considering short-term haloperidol with cautious titration. Antipsychotics should be used with caution or avoided in Parkinson's disease and dementia with Lewy bodies.
+
+@src
+- [NICE CG103: delirium, prevention, diagnosis and management](https://www.nice.org.uk/guidance/cg103) | Updated January 2023
+- [The 4AT](https://www.the4at.com/)
+- [UKHSA: diagnosis of urinary tract infections](https://www.gov.uk/government/publications/urinary-tract-infection-diagnosis)
+- [NICE CKS: delirium](https://cks.nice.org.uk/topics/delirium/) | Companion reading
+@reflect Think of the last care home resident described to you as "not themselves". Was delirium formally assessed?
+
+@module weight | Frailty syndromes | Weight loss, malnutrition and sarcopenia | 20
+@lead Unintentional weight loss in an older adult: definitions, causes, when to suspect cancer, and what helps.
+@obj
+- Apply the NICE definitions of malnutrition and risk of malnutrition
+- Work through the causes of weight loss in an older person
+- Recognise the pattern NICE links to pancreatic cancer
+- Define sarcopenia and state how it is identified
+
+## Definitions and screening
+[NICE CG32](https://www.nice.org.uk/guidance/cg32) defines a person as malnourished with any one of:
+- body mass index below 18.5 kg/m²
+- unintentional weight loss of more than 10% in the last 3 to 6 months
+- body mass index below 20 kg/m² with unintentional weight loss of more than 5% in the last 3 to 6 months
+
+A person is at risk if they have eaten little or nothing for more than 5 days, or are likely to for the next 5 days, or have poor absorption, high losses or increased needs.
+
+NICE advises screening when people register with a practice and whenever there is clinical concern, on admission to a care home, and at opportunities such as health checks and vaccination clinics. The Malnutrition Universal Screening Tool is the usual instrument.
+
+## Causes
+|Group|Examples
+|Disease|Cancer; heart failure, COPD, kidney disease; hyperthyroidism, diabetes; malabsorption; chronic infection
+|Mind|Depression, dementia, delirium, bereavement, alcohol
+|Mouth and swallow|Poor dentition, dry mouth, dysphagia
+|Medicines|Metformin, digoxin, opioids, cholinesterase inhibitors, SSRIs early in treatment; anticholinergics through dry mouth
+|Means and function|Poverty, isolation, unable to shop or cook, needing help to eat
+
+## Assessment
+Take a history of intake, appetite, swallowing, bowel habit, mood and memory, and ask who shops and cooks. Weigh the person and calculate the percentage lost. Examine the mouth, chest, abdomen, breasts and lymph nodes.
+
+Initial tests usually include a full blood count, renal function, liver function, calcium, C-reactive protein, thyroid function and HbA1c, with a chest X-ray and a faecal immunochemical test where indicated.
+
+[NICE NG12](https://www.nice.org.uk/guidance/ng12) treats unexplained weight loss as a feature of several cancers, including colorectal, gastro-oesophageal, lung, prostate, pancreatic and urological cancer, and asks for an assessment for other features of each.
+
+!warn In people aged 60 and over with weight loss and any of diarrhoea, back pain, abdominal pain, nausea, vomiting, constipation or new-onset diabetes, NICE NG12 advises considering an urgent direct access CT scan within 2 weeks to assess for pancreatic cancer, or an urgent ultrasound if CT is not available.
+
+Many areas also run a pathway for non-specific symptoms that accepts unexplained weight loss.
+
+## Sarcopenia
+The European consensus definition ([Cruz-Jentoft 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/)) starts with muscle strength. Low strength makes sarcopenia probable; low muscle quantity or quality confirms it; poor physical performance makes it severe.
+
+|Measure|Cut-off
+|Grip strength|Below 27 kg in men, below 16 kg in women
+|Chair stand, five rises|More than 15 seconds
+|Gait speed|0.8 metres per second or slower
+|Timed Up and Go|20 seconds or more
+
+The SARC-F questionnaire can be used to find cases, though it mainly detects severe ones. Resistance exercise is the main treatment, supported by adequate energy and protein.
+
+## Management
+- Treat the causes found, including pain, low mood, constipation and dental problems
+- Food first: fortified meals, snacks and nourishing drinks, and help with shopping or mealtimes
+- Oral nutritional supplements where food alone is not enough, with a goal and a review date
+- Refer people with dysphagia for a swallowing assessment
+- Be aware of refeeding risk in people who have eaten very little for more than 10 days or have a body mass index below 16
+
+NICE advises against routine tube feeding in severe dementia unless it is for a potentially reversible problem. Near the end of life, falling intake is part of dying and the aim becomes comfort.
+
+@case Weight loss after bereavement
+Mr T is 81. His wife died six months ago. His weight has fallen from 68 kg to 61 kg in four months. He has a new ache in his mid back, and a routine HbA1c is 58 mmol/mol; it was normal last year.
+? How do you interpret this, and what do you arrange?
+> He has lost 10.3% of his weight in four months, which meets the NICE definition of malnutrition. Bereavement is a plausible cause, and it should not close the assessment.
+> He is over 60 with weight loss, back pain and new-onset diabetes. NICE NG12 advises considering an urgent direct access CT scan within 2 weeks for pancreatic cancer.
+> Alongside that: screen for depression, look in his mouth, ask how he is managing meals alone, check the baseline bloods, and start food-first measures.
+
+@quiz
+Q Which person meets the NICE CG32 definition of malnutrition?
+- Body mass index 21 with 4% weight loss in 6 months
++ Body mass index 19.5 with 6% unintentional weight loss in 4 months
+- Body mass index 22 with 8% intentional weight loss in 6 months
+- Body mass index 19 with stable weight
+= A body mass index below 20 with unintentional loss of more than 5% in 3 to 6 months meets the definition. The others are a body mass index below 18.5, or unintentional loss of more than 10%.
+
+Q A woman of 67 has lost weight and has new-onset diabetes. What does NICE NG12 advise considering?
+- A routine gastroenterology referral
+- Repeat HbA1c in 3 months
++ An urgent direct access CT scan within 2 weeks
+- CA 19-9 measurement in primary care
+= Weight loss in a person aged 60 or over with new-onset diabetes is one of the combinations for which NICE advises considering urgent CT, or ultrasound if CT is unavailable, to assess for pancreatic cancer.
+
+Q In the 2019 European consensus, what makes sarcopenia probable?
+- Low body mass index
++ Low muscle strength
+- Slow gait speed alone
+- Low muscle mass on DXA alone
+= Low strength, for example grip below 27 kg in men or 16 kg in women, identifies probable sarcopenia. Low muscle quantity or quality confirms it.
+
+Q What does NICE advise about tube feeding in severe dementia?
+- Offer it when oral intake falls below half of requirements
++ Do not use it routinely unless it is for a potentially reversible problem
+- Offer it if the family requests it
+- It should be started before weight loss occurs
+= NICE NG97 advises against routine enteral feeding in severe dementia and provides a decision aid for discussions with families.
+
+@src
+- [NICE CG32: nutrition support for adults](https://www.nice.org.uk/guidance/cg32)
+- [NICE NG12: suspected cancer, recognition and referral](https://www.nice.org.uk/guidance/ng12)
+- [Cruz-Jentoft 2019: sarcopenia, revised European consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/)
+- [NICE NG97: dementia](https://www.nice.org.uk/guidance/ng97) | Enteral feeding in severe dementia
+@reflect How reliably are weights recorded for your housebound patients and care home residents?
